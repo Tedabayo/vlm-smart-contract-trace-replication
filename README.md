@@ -2,9 +2,9 @@
 
 This repository accompanies a KTH master's thesis on how three AI models analyse 20 historical Ethereum smart-contract exploits under five evidence conditions. The study evaluates 300 responses for vulnerability classification, root-cause explanation, and evidence localisation.
 
-## Thesis results
+## Original experimental results
 
-The models correctly classified **179 of 300 responses (59.7%)** under the corrected MetaPool reference label. Among those 179 responses, **157 (87.7%)** received full credit for both root-cause explanation and applicable evidence localisation. For the combined source-and-trace conditions, this localisation measure uses the source-localisation score.
+In the original experimental runs, the models correctly classified **179 of 300 responses (59.7%)** under the corrected MetaPool reference label. Among those 179 responses, **157 (87.7%)** received full credit for both root-cause explanation and applicable evidence localisation. For the combined source-and-trace conditions, this localisation measure uses the source-localisation score.
 
 The correction changes the reference class for MetaPool (`case_09`) from Improper Input Validation to Business Logic Flaw. Seven existing responses receive classification credit under the corrected label. Both analyses use the same 300 responses and the same researcher-assigned root-cause and localisation scores.
 
@@ -17,11 +17,19 @@ Download the research archive from the [v0.1.0 release](https://github.com/Tedab
 - **Responses and scoring.** The archive contains 300 model-response records and 41 original scoring files. The researcher scored the original responses. The public copies of 100 responses contain redactions.
 - **Verification.** The package includes a checksum manifest, input-coverage checks, an offline aggregation script, historical preparation scripts, and documentation of the publication review and methodological limitations.
 
+## Source-input reconstruction
+
+The [source reconstruction package](O1_source_reconstruction/README.md) provides a retrieval script, historical contract addresses, extraction manifests and SHA-256 verification records for Conditions A, C-LM and C-VLM.
+
+On 3 December 2026, the thesis author successfully reconstructed all 90 unique excerpts (270 condition-specific files) from Etherscan API V2 in a consolidated retrieval test. All reconstructed excerpt hashes matched the revised experimental input manifest, which was also checked against the revised local experimental archive. The procedure requires Python 3, internet access and an Etherscan API key.
+
+Third-party contract source code is not directly redistributed. The original v0.1.0 release remains unchanged. Compatibility with its withheld-file records and end-to-end model reruns have not been independently verified.
+
 ## Offline verification
 
 Download and extract the v0.1.0 research archive. Run the commands below from the extracted directory containing `reproduce_aggregates.py` and the `scoring/` folder.
 
-### Reproduce the thesis result (179/300)
+### Reproduce the original corrected result (179/300)
 
 Run the following command with Python 3 in a Bash-compatible shell. It first runs the archive's original consistency checks, then applies the corrected MetaPool label in memory. It prints each classification that changes and the two corrected totals. The archived files remain unchanged.
 
@@ -78,7 +86,7 @@ The original aggregation script uses the earlier MetaPool label. It reproduces *
 
 ## Scope and limitations
 
-The archive supports inspection of the included traces, file-integrity checks, and verification of aggregate results from the recorded scores. Complete independent reproduction of all commercial model requests is limited by withheld third-party Solidity/Vyper source excerpts, redactions in public response copies, and incomplete per-request invocation metadata. The original GPT and Claude collection runners are unavailable. The aggregate checks reproduce the researcher's recorded judgments and do not independently re-score the responses.
+The archive supports inspection of the included traces, file-integrity checks, and verification of aggregate results from the recorded scores. The original release withholds third-party Solidity/Vyper source excerpts; the separate reconstruction procedure described above recovers the source inputs of the revised experimental archive. Complete independent reproduction of all commercial model requests remains limited by redactions in public response copies, incomplete per-request invocation metadata, and the absence of an end-to-end replication test. Public source reconstruction also depends on continued Etherscan availability and API access. The original GPT and Claude collection runners are unavailable. The aggregate checks reproduce the researcher's recorded judgments and do not independently re-score the responses.
 
 The researcher identified Alchemy Ethereum Mainnet as the RPC provider used with Foundry Anvil for transaction reconstruction, based on locally reviewed shell history. The archive contains no credentials. This attribution does not establish redistribution rights for third-party data.
 
