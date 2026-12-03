@@ -1,0 +1,1360 @@
+[
+  {
+    "case": "case_01",
+    "incident": "Popsicle",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "47503c80194c7168e41c5223b488a48fec090114716577c89e5719e7dd972d6b",
+    "size": 434,
+    "source": {
+      "path": "source/SorbettoFragola.sol",
+      "start": 1564,
+      "end": 1573,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_01",
+    "incident": "Popsicle",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "70f564dce550077c7d0fbbdadb49351edc580f51bea306bc9081acccfafa219a",
+    "size": 97,
+    "source": {
+      "path": "source/SorbettoFragola.sol",
+      "start": 1661,
+      "end": 1661,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_01",
+    "incident": "Popsicle",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "cdd6d39432a5809ff66ce8d2c30b9afa9ad9b7304b1d4131b3950f6078b8128b",
+    "size": 1054,
+    "source": {
+      "path": "source/SorbettoFragola.sol",
+      "start": 2426,
+      "end": 2460,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_01",
+    "incident": "Popsicle",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "224d9638024666daa9b8a0a0187e448a081fda52172d83b1d2971a878950678f",
+    "size": 536,
+    "source": {
+      "path": "source/SorbettoFragola.sol",
+      "start": 2463,
+      "end": 2484,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_01",
+    "incident": "Popsicle",
+    "excerpt": "excerpt_5.sol",
+    "sha256": "43129eb80a0e3063157ea598a8fba0134e1aa3b93c098cb670b51e3f16e696e1",
+    "size": 1003,
+    "source": {
+      "path": "source/SorbettoFragola.sol",
+      "start": 2727,
+      "end": 2749,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_01",
+    "incident": "Popsicle",
+    "excerpt": "excerpt_6.sol",
+    "sha256": "f578d77788914be4193e3ed19a69bf06fb4d0789b6e28279d1a893b5f1103ebb",
+    "size": 161,
+    "source": {
+      "path": "source/SorbettoFragola.sol",
+      "start": 2751,
+      "end": 2755,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_01",
+    "incident": "Popsicle",
+    "excerpt": "excerpt_7.sol",
+    "sha256": "83abbb9aeb32cdb293da981f4bcded5b432d9ccd5c83e643c6d74b196940a6cc",
+    "size": 875,
+    "source": {
+      "path": "source/SorbettoFragola.sol",
+      "start": 2765,
+      "end": 2783,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_01",
+    "incident": "Popsicle",
+    "excerpt": "excerpt_8.sol",
+    "sha256": "c98ec687fed6949c718b79b024f1f02ee7a6cd475fe13ec9539a37217b5121f4",
+    "size": 731,
+    "source": {
+      "path": "source/SorbettoFragola.sol",
+      "start": 2786,
+      "end": 2803,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_02",
+    "incident": "FloorDAO",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "731fab05c06ddb8dcb63fe5f8a77c7fe30af2a82a02f7855869f3f49fbd860bc",
+    "size": 783,
+    "source": {
+      "path": "source/Staking.sol",
+      "start": 170,
+      "end": 191,
+      "method": "exact",
+      "declared_spdx": "AGPL-3.0-or-later"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_02",
+    "incident": "FloorDAO",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "874bd0238696764b89d1a3c697885e61ff2c19b1c2a3646dd6f58a4db6a0291e",
+    "size": 834,
+    "source": {
+      "path": "source/Staking.sol",
+      "start": 221,
+      "end": 242,
+      "method": "exact",
+      "declared_spdx": "AGPL-3.0-or-later"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_02",
+    "incident": "FloorDAO",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "fbd33c71455af9b2a92d8d41898fe4fb963416b8cec281f9a93f458e0ceeb6dd",
+    "size": 445,
+    "source": {
+      "path": "source/Staking.sol",
+      "start": 252,
+      "end": 264,
+      "method": "exact",
+      "declared_spdx": "AGPL-3.0-or-later"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_02",
+    "incident": "FloorDAO",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "e547fe50fa21d04d1fb816d689ad5dcdef092562dbb40f405f661f5e4295a37a",
+    "size": 178,
+    "source": {
+      "path": "source/Staking.sol",
+      "start": 29,
+      "end": 34,
+      "method": "exact",
+      "declared_spdx": "AGPL-3.0-or-later"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_02",
+    "incident": "FloorDAO",
+    "excerpt": "excerpt_5.sol",
+    "sha256": "0e9b040dc5bae52ad23e26f01b16542ca2550593f90f5a9039ff63476a87c7c7",
+    "size": 966,
+    "source": {
+      "path": "source/Staking.sol",
+      "start": 88,
+      "end": 115,
+      "method": "exact",
+      "declared_spdx": "AGPL-3.0-or-later"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_03",
+    "incident": "Pawnfi",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "349cbc754c8dc39c4d165af875c95da7115fe9cf372bd511ec3e30e773d9e749",
+    "size": 1536,
+    "source": {
+      "path": "source/ApeStaking.sol",
+      "start": 260,
+      "end": 296,
+      "method": "exact",
+      "declared_spdx": "BSD-3-Clause"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_03",
+    "incident": "Pawnfi",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "2286d4bf95fdf6d4b99c7e8ec2ffa14fc136e10d1abdce947577e3e7549a5dae",
+    "size": 697,
+    "source": {
+      "path": "source/ApeStaking.sol",
+      "start": 298,
+      "end": 312,
+      "method": "exact",
+      "declared_spdx": "BSD-3-Clause"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_03",
+    "incident": "Pawnfi",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "4a6eb26a9f5241b14828a54a0907ad6c67322fb410cb596fa2bfab5a1e864570",
+    "size": 1786,
+    "source": {
+      "path": "source/ApeStaking.sol",
+      "start": 321,
+      "end": 358,
+      "method": "exact",
+      "declared_spdx": "BSD-3-Clause"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_03",
+    "incident": "Pawnfi",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "b391716df282c50ba8e279cfb4beb0f94953132e386cc19ccb9c7fa18d98431a",
+    "size": 1991,
+    "source": {
+      "path": "source/ApeStaking.sol",
+      "start": 425,
+      "end": 464,
+      "method": "exact",
+      "declared_spdx": "BSD-3-Clause"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_03",
+    "incident": "Pawnfi",
+    "excerpt": "excerpt_5.sol",
+    "sha256": "bcfbc8f50e2587941908e2676f1d8a76c2c703f9ceb249cb16e7edaa02b05bdc",
+    "size": 1869,
+    "source": {
+      "path": "source/ApeStaking.sol",
+      "start": 528,
+      "end": 570,
+      "method": "exact",
+      "declared_spdx": "BSD-3-Clause"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_03",
+    "incident": "Pawnfi",
+    "excerpt": "excerpt_6.sol",
+    "sha256": "dc72e571c2d25a8c8c5980c66d3d4d048601f21c049c4a2ae0ea997ea8778ae5",
+    "size": 223,
+    "source": {
+      "path": "source/ApeStaking.sol",
+      "start": 750,
+      "end": 754,
+      "method": "exact",
+      "declared_spdx": "BSD-3-Clause"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_03",
+    "incident": "Pawnfi",
+    "excerpt": "excerpt_7.sol",
+    "sha256": "f196e812ae7b690c940bccdd528b1cf82908747ed6b48d52c9eaf80cbe19e2d1",
+    "size": 66,
+    "source": {
+      "path": "source/IApePool.sol",
+      "start": 46,
+      "end": 46,
+      "method": "exact",
+      "declared_spdx": "BSD-3-Clause"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_04",
+    "incident": "DePay",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "46c32cf8e5653424749b16bdb183876ddb68bc441fa5010618cb21c6e798a4e1",
+    "size": 860,
+    "source": {
+      "path": "source/DePayRouterV1.sol",
+      "start": 743,
+      "end": 764,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_04",
+    "incident": "DePay",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "48e040352bc04eaa25eabea16bd772703f92fba649f1ba595c3d2bb81f7c62fd",
+    "size": 1007,
+    "source": {
+      "path": "source/DePayRouterV1.sol",
+      "start": 784,
+      "end": 810,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_04",
+    "incident": "DePay",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "60330d07b42657f6832d2b42d46a15a507e34052827b8b4d170deeebcf703425",
+    "size": 179,
+    "source": {
+      "path": "source/DePayRouterV1.sol",
+      "start": 812,
+      "end": 814,
+      "method": "normalise_CRLF",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_05",
+    "incident": "Audius",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "79ba4aec2da95bea19507b872de3206109cb942f43131b7cc898d2e25ba2a70a",
+    "size": 1589,
+    "source": {
+      "path": "source/AudiusAdminUpgradeabilityProxy.sol",
+      "start": 117,
+      "end": 164,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_05",
+    "incident": "Audius",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "72541d18a6730a798b7e16b06cd1ddc821186d343e5419e9b41cde99f458d403",
+    "size": 2177,
+    "source": {
+      "path": "source/AudiusAdminUpgradeabilityProxy.sol",
+      "start": 208,
+      "end": 268,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_05",
+    "incident": "Audius",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "870515b5ea0fa8acb83478279e46b16803756d3665e80786e43eccce770aa127",
+    "size": 1405,
+    "source": {
+      "path": "source/Governance.sol",
+      "start": 406,
+      "end": 452,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_05",
+    "incident": "Audius",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "46489bb9e82dff88333ae71b78e1f87f8c5fb9afab9c4152f6212df17371f906",
+    "size": 1097,
+    "source": {
+      "path": "source/Governance.sol",
+      "start": 466,
+      "end": 494,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_05",
+    "incident": "Audius",
+    "excerpt": "excerpt_5.sol",
+    "sha256": "ff79212baf45b4dc761efcc40d06a0f5d5b29091957699a3bcecc4854be2f9a5",
+    "size": 1278,
+    "source": {
+      "path": "source/Governance.sol",
+      "start": 5430,
+      "end": 5466,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_06",
+    "incident": "EtherFiAtomicQueue",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "bb5294a79c6ef46d6121c3f79f3293629e6f33aff5a6b2f441dc13a3f1b1b4ba",
+    "size": 668,
+    "source": {
+      "path": "source/src/modules/atomic-queue/AtomicQueue.sol",
+      "start": 157,
+      "end": 174,
+      "method": "exact",
+      "declared_spdx": "Apache-2.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_06",
+    "incident": "EtherFiAtomicQueue",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "f33e86cd2d858a7c61e807394aa0bdcb29e398faadcb647927437a694b5add7f",
+    "size": 2380,
+    "source": {
+      "path": "source/src/modules/atomic-queue/AtomicQueue.sol",
+      "start": 190,
+      "end": 246,
+      "method": "exact",
+      "declared_spdx": "Apache-2.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_06",
+    "incident": "EtherFiAtomicQueue",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "3ae832068935e621d38958e1faa28a01a331d350a4f8b4be6221b39b99c42558",
+    "size": 331,
+    "source": {
+      "path": "source/src/modules/atomic-queue/AtomicQueue.sol",
+      "start": 37,
+      "end": 42,
+      "method": "exact",
+      "declared_spdx": "Apache-2.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_06",
+    "incident": "EtherFiAtomicQueue",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "5ea735ebdbd5fd274f4e22cd91176292d74d25c378362df621195c563f1bbf52",
+    "size": 203,
+    "source": {
+      "path": "source/src/modules/atomic-queue/IAtomicSolver.sol",
+      "start": 18,
+      "end": 25,
+      "method": "exact",
+      "declared_spdx": "GPL-2.0-or-later"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_07",
+    "incident": "SuperRare",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "10692bdad2d352ab9e429b89932c41233fe37cfe9cf609898b9cc7e1fc927a32",
+    "size": 868,
+    "source": {
+      "path": "source/MerkleProof.sol",
+      "start": 45,
+      "end": 63,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_07",
+    "incident": "SuperRare",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "61ce13e91273fec7724a8f421eef6f2eafcccd17a6ab6188a039b8c94f422a57",
+    "size": 564,
+    "source": {
+      "path": "source/RareStakingV1.sol",
+      "start": 142,
+      "end": 160,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_07",
+    "incident": "SuperRare",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "c0d8f418e4ca539383bbab2b76ae3f81fd1d9ec204593bdd68d5fc2d4d4756d7",
+    "size": 460,
+    "source": {
+      "path": "source/RareStakingV1.sol",
+      "start": 162,
+      "end": 176,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_07",
+    "incident": "SuperRare",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "659b44376e13618d57945e16abce9084f0288bb3db1d3efbe3dfbfa99697918d",
+    "size": 417,
+    "source": {
+      "path": "source/RareStakingV1.sol",
+      "start": 178,
+      "end": 184,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_08",
+    "incident": "DODO",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "ec91b29ef018fd26d92d80ff379686489e9b06922ce5c09a301b1e58644f77cb",
+    "size": 2103,
+    "source": {
+      "path": "source/DVM.sol",
+      "start": 1217,
+      "end": 1275,
+      "method": "normalise_CRLF",
+      "declared_spdx": "Apache-2.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_08",
+    "incident": "DODO",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "1b8e3216011fa71f49310a5f650f458391c3e16faf44ce1d3af5241b1a8e2eec",
+    "size": 1723,
+    "source": {
+      "path": "source/DVM.sol",
+      "start": 1415,
+      "end": 1465,
+      "method": "normalise_CRLF",
+      "declared_spdx": "Apache-2.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_08",
+    "incident": "DODO",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "2f2d652d7ae8bed86f1cb3ec4f38c2c00db17918a716364339881d299102aaec",
+    "size": 644,
+    "source": {
+      "path": "source/DVM.sol",
+      "start": 22,
+      "end": 45,
+      "method": "normalise_CRLF",
+      "declared_spdx": "Apache-2.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_09",
+    "incident": "MetaPool",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "827b45f1b114f7ee2b06f30f49a273f88c42f723e4f16552444c7aa5230f4158",
+    "size": 345,
+    "source": {
+      "path": "source/ERC4626Upgradeable.sol",
+      "start": 142,
+      "end": 150,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_09",
+    "incident": "MetaPool",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "8868c33f578b07cb510bfc2969e89ab6177a4d5354ba6bf3398275ce0da9b790",
+    "size": 885,
+    "source": {
+      "path": "source/ERC4626Upgradeable.sol",
+      "start": 230,
+      "end": 247,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_09",
+    "incident": "MetaPool",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "2150e26523596253aad6a0c00682db946d91fa16e03f7baa09b42981ca9d4b6e",
+    "size": 680,
+    "source": {
+      "path": "source/Staking.sol",
+      "start": 337,
+      "end": 351,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_09",
+    "incident": "MetaPool",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "562a627489c59463a63313b88910170e4a1979096ac88e2b804a02b1b0bccd52",
+    "size": 974,
+    "source": {
+      "path": "source/Staking.sol",
+      "start": 355,
+      "end": 380,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_10",
+    "incident": "DoughFina",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "52926f8c4317221bd53353e7ac352361c18963f636272bbc3387098e48529145",
+    "size": 463,
+    "source": {
+      "path": "source/ConnectorDeleverageParaswap.sol",
+      "start": 111,
+      "end": 114,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_10",
+    "incident": "DoughFina",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "49f3a4423a4f6072b0d4ff79beda62dc5fe744baa33bc2f44a77689012b8eb9a",
+    "size": 851,
+    "source": {
+      "path": "source/ConnectorDeleverageParaswap.sol",
+      "start": 257,
+      "end": 267,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_10",
+    "incident": "DoughFina",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "58422823258691f4c7351672e3005c0d8f58f63122d5690901cbf4367000b676",
+    "size": 861,
+    "source": {
+      "path": "source/ConnectorDeleverageParaswap.sol",
+      "start": 331,
+      "end": 346,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_10",
+    "incident": "DoughFina",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "7b24578752d1a16ab93fc47105494d81705968781e9d798d14b4f2f91414175d",
+    "size": 363,
+    "source": {
+      "path": "source/ConnectorDeleverageParaswap.sol",
+      "start": 80,
+      "end": 83,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_10",
+    "incident": "DoughFina",
+    "excerpt": "excerpt_5.sol",
+    "sha256": "5e96a621a03d5513bf174d606f7a8e3c96cb8cef7e9b83c1a56e26d49299168a",
+    "size": 157,
+    "source": {
+      "path": "source/Interfaces.sol",
+      "start": 18,
+      "end": 18,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_11",
+    "incident": "Prisma",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "4918e7876c42c6527db9556dfd9b004f74958940eacfeaf1272e7110b04cd6a0",
+    "size": 810,
+    "source": {
+      "path": "source/MigrateTroveZap.sol",
+      "start": 62,
+      "end": 83,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_11",
+    "incident": "Prisma",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "4fd325d2d63ea0e2e7acb2d957b648a7f44f8bb4454407dd83ac240d6211484e",
+    "size": 1348,
+    "source": {
+      "path": "source/MigrateTroveZap.sol",
+      "start": 86,
+      "end": 118,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_12",
+    "incident": "Pickle",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "ac6db0435437070dde76700a4ae4bb4b137990672b209fe6a8433d482de59cee",
+    "size": 180,
+    "source": {
+      "path": "source/controller-v4.sol",
+      "start": 243,
+      "end": 246,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_12",
+    "incident": "Pickle",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "0735d74669aee97e29a1ad57aaba8cc3bb80168bbb3b60e5bbb13c6fafd29ac3",
+    "size": 3237,
+    "source": {
+      "path": "source/controller-v4.sol",
+      "start": 249,
+      "end": 334,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_13",
+    "incident": "Harvest",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "726e5e26921b23aa22e89da5ad2d30e7dbb36236479173e5f2d87b4b32961760",
+    "size": 1442,
+    "source": {
+      "path": "source/CRVStrategyStableMainnet.sol",
+      "start": 1003,
+      "end": 1030,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_13",
+    "incident": "Harvest",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "a12c45f46195b0c4d8c6f241a5cbec94a4b9cd6a5a534078606ce4bd4dc7ac1f",
+    "size": 350,
+    "source": {
+      "path": "source/CRVStrategyStableMainnet.sol",
+      "start": 1070,
+      "end": 1078,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_13",
+    "incident": "Harvest",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "24d58726e0be70391374cf2b8a96b9b86bfd626a94437c5afd5ed128da18376f",
+    "size": 363,
+    "source": {
+      "path": "source/CRVStrategyStableMainnet.sol",
+      "start": 830,
+      "end": 837,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_13",
+    "incident": "Harvest",
+    "excerpt": "excerpt_4.vy",
+    "sha256": "a536c85ac110baf655a56c3bff92f04ce801a68761e557443d2f959230fb2638",
+    "size": 277,
+    "source": {
+      "path": "source/Curve_Valuation_Pool.vy",
+      "start": 285,
+      "end": 291,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_13",
+    "incident": "Harvest",
+    "excerpt": "excerpt_5.vy",
+    "sha256": "427b3cd5bd727c85abe9bf0b508f8cea4a4661d3db22ad11eb4bf0fc640ff0ff",
+    "size": 1377,
+    "source": {
+      "path": "source/Curve_Y_Pool.vy",
+      "start": 426,
+      "end": 461,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_13",
+    "incident": "Harvest",
+    "excerpt": "excerpt_6.sol",
+    "sha256": "ae4650fed5140960eb0633b4fbf11ddfc08986368379ee886f2c9645be077674",
+    "size": 293,
+    "source": {
+      "path": "source/Harvest_Vault.sol",
+      "start": 1444,
+      "end": 1452,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": [
+      {
+        "path": "source/VaultYCRV.sol",
+        "start": 1103,
+        "end": 1111,
+        "method": "exact",
+        "declared_spdx": "NO SPDX FOUND"
+      }
+    ]
+  },
+  {
+    "case": "case_13",
+    "incident": "Harvest",
+    "excerpt": "excerpt_7.sol",
+    "sha256": "b93bb2147841e2dae048179861d94b08b8565d6b6bad762e70ab356c157137fc",
+    "size": 1245,
+    "source": {
+      "path": "source/Harvest_Vault.sol",
+      "start": 1461,
+      "end": 1489,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_14",
+    "incident": "Makina",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "1a72d48c0f060e3d4dd40cc4e96d8541b53db871af5edf049986523da33e0d7e",
+    "size": 557,
+    "source": {
+      "path": "source/caliber/src/caliber/Caliber.sol",
+      "start": 331,
+      "end": 345,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_14",
+    "incident": "Makina",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "623452e855e3cc1256a531c6739cb42749b2bf73ba62263da248e6698e38cff1",
+    "size": 2186,
+    "source": {
+      "path": "source/caliber/src/caliber/Caliber.sol",
+      "start": 726,
+      "end": 783,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_14",
+    "incident": "Makina",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "f6a42cbb60a7db0915248680231d8986c419456d415b12f2b0a1dbca994d81a7",
+    "size": 1069,
+    "source": {
+      "path": "source/caliber/src/caliber/Caliber.sol",
+      "start": 863,
+      "end": 886,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_14",
+    "incident": "Makina",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "132869228a0944cef5a7825bb1f5629d5cd636dacd1aefada3a3e6cd91908428",
+    "size": 267,
+    "source": {
+      "path": "source/machine/src/libraries/MachineUtils.sol",
+      "start": 33,
+      "end": 37,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_14",
+    "incident": "Makina",
+    "excerpt": "excerpt_5.sol",
+    "sha256": "05a0c68e9080468152555b42585701f92d4758069cd6763cc52685c5e64f633e",
+    "size": 489,
+    "source": {
+      "path": "source/machine/src/machine/Machine.sol",
+      "start": 392,
+      "end": 404,
+      "method": "exact",
+      "declared_spdx": "BUSL-1.1"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_15",
+    "incident": "IndexedFinance",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "0c1bbab2caac4a64eb0fb2e4890d680c7e59ee7995f00e371968fede81c42d51",
+    "size": 1251,
+    "source": {
+      "path": "source/IndexPool.sol",
+      "start": 1316,
+      "end": 1347,
+      "method": "exact",
+      "declared_spdx": "GPL-3.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_15",
+    "incident": "IndexedFinance",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "9cc1d9c22ea73ba01fd9bc1b67c3ca783f3f9bef9177c8d59192980524b06391",
+    "size": 623,
+    "source": {
+      "path": "source/IndexPool.sol",
+      "start": 289,
+      "end": 308,
+      "method": "exact",
+      "declared_spdx": "GPL-3.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_15",
+    "incident": "IndexedFinance",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "f49e465f761012e4e903df19a81f6432d83165a928b444755c06441a23bd07f2",
+    "size": 1507,
+    "source": {
+      "path": "source/IndexPool.sol",
+      "start": 349,
+      "end": 401,
+      "method": "exact",
+      "declared_spdx": "GPL-3.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_15",
+    "incident": "IndexedFinance",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "5d1d9734548284c5c95089b5ce4d77113b91d8397be5c69810577242abc38b1b",
+    "size": 1030,
+    "source": {
+      "path": "source/IndexPool.sol",
+      "start": 936,
+      "end": 968,
+      "method": "exact",
+      "declared_spdx": "GPL-3.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_15",
+    "incident": "IndexedFinance",
+    "excerpt": "excerpt_5.sol",
+    "sha256": "9f59ba5176cf7afb5321767b74e6480c1e123ec3505049194eca18e1ccebe126",
+    "size": 804,
+    "source": {
+      "path": "source/MarketCapSqrtController.sol",
+      "start": 397,
+      "end": 413,
+      "method": "exact",
+      "declared_spdx": "GPL-3.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_15",
+    "incident": "IndexedFinance",
+    "excerpt": "excerpt_6.sol",
+    "sha256": "8931b02efe30b0056714c838c2e946a35e6bda1b525d74ca2195ede305cdfdd8",
+    "size": 1816,
+    "source": {
+      "path": "source/MarketCapSqrtController.sol",
+      "start": 433,
+      "end": 480,
+      "method": "exact",
+      "declared_spdx": "GPL-3.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_15",
+    "incident": "IndexedFinance",
+    "excerpt": "excerpt_7.sol",
+    "sha256": "932ce855d5332a2cce1b9d792b7f76ac6e7ed7fabc3821c62454baf39483f62b",
+    "size": 520,
+    "source": {
+      "path": "source/MarketCapSqrtController.sol",
+      "start": 614,
+      "end": 627,
+      "method": "exact",
+      "declared_spdx": "GPL-3.0"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_16",
+    "incident": "Zunami",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "f96cd8cacfdc1f6d33e4a9dec31135194931951aa1026b8180eba06e1beb9adb",
+    "size": 570,
+    "source": {
+      "path": "source/ElasticERC20.sol",
+      "start": 33,
+      "end": 48,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_16",
+    "incident": "Zunami",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "50295f8fb90be3d458a6a648b68cd61f9ac45385c40832ff112dcb21fa2b45b3",
+    "size": 88,
+    "source": {
+      "path": "source/IAssetPriceOracle.sol",
+      "start": 4,
+      "end": 6,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_16",
+    "incident": "Zunami",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "9bd332c819aa7e0d16e7d88bf9af9559d3ded848c79c76e2aea3458cb6287a7b",
+    "size": 215,
+    "source": {
+      "path": "source/PricableAsset.sol",
+      "start": 16,
+      "end": 22,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_16",
+    "incident": "Zunami",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "57fe7478825d63678126a26f26b232850eb109daea737941a6ec6455bf4e0a45",
+    "size": 323,
+    "source": {
+      "path": "source/PricableAsset.sol",
+      "start": 31,
+      "end": 38,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_16",
+    "incident": "Zunami",
+    "excerpt": "excerpt_5.sol",
+    "sha256": "9a1cf24d4ed7c4d0d322f7556384d2a787736781a29bbaa1293927a3b6292b5a",
+    "size": 177,
+    "source": {
+      "path": "source/PricableAsset.sol",
+      "start": 40,
+      "end": 44,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_16",
+    "incident": "Zunami",
+    "excerpt": "excerpt_6.sol",
+    "sha256": "060602b8df79924c13b53e55a3959be4cff95b90751680d57c741921e122f239",
+    "size": 111,
+    "source": {
+      "path": "source/ZunamiElasticRigidVault.sol",
+      "start": 57,
+      "end": 59,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_17",
+    "incident": "Akropolis",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "dd530c719ef9eb8c459f62a2161611f616b379057606a17ccc47169e8798b675",
+    "size": 568,
+    "source": {
+      "path": "source/savingsmodule/SavingsModule.sol",
+      "start": 1996,
+      "end": 2004,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_17",
+    "incident": "Akropolis",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "cf5a7b8b9df985b5e72412f5330fa37e2c7cb540614c981035182553feb0f4ee",
+    "size": 2198,
+    "source": {
+      "path": "source/savingsmodule/SavingsModule.sol",
+      "start": 1940,
+      "end": 1994,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_17",
+    "incident": "Akropolis",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "34074d5f7c416e22de260909d36d290afce02167c6f3ad3200a5f9c9aa292c75",
+    "size": 384,
+    "source": {
+      "path": "source/savingsmodule/SavingsModule.sol",
+      "start": 1736,
+      "end": 1739,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_17",
+    "incident": "Akropolis",
+    "excerpt": "excerpt_4.sol",
+    "sha256": "edb89b073af06fc32aaa6b748fc675b9b278b1fdfae460ec095ddb6dad9fe43a",
+    "size": 405,
+    "source": {
+      "path": "source/savingsmodule/SavingsModule.sol",
+      "start": 2224,
+      "end": 2233,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_18",
+    "incident": "Revest",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "119b3940e7009268e8219c912183010bb78973801ba7fccbb6665f181cf2fd56",
+    "size": 222,
+    "source": {
+      "path": "source/FNFTHandler.sol",
+      "start": 40,
+      "end": 44,
+      "method": "exact",
+      "declared_spdx": "GNU-GPL v3.0 or later"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_18",
+    "incident": "Revest",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "f459af5d298974ad0fcd64ffcd509d1280208e472f26ec4dcaed76507f810b62",
+    "size": 2541,
+    "source": {
+      "path": "source/Revest.sol",
+      "start": 235,
+      "end": 297,
+      "method": "exact",
+      "declared_spdx": "GNU-GPL v3.0 or later"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_18",
+    "incident": "Revest",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "0aee218ce4e4dfbc0751af33066eb48d0cb8fe7630e85c901b7451ecea7c5e8c",
+    "size": 443,
+    "source": {
+      "path": "source/TokenVault.sol",
+      "start": 190,
+      "end": 202,
+      "method": "exact",
+      "declared_spdx": "GNU-GPL v3.0 or later"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_19",
+    "incident": "DFX",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "5bc1afe1dfcc08d71b09f9ee9d69530224e24382910ece85c0abbff24ee74f22",
+    "size": 151,
+    "source": {
+      "path": "source/Curve.sol",
+      "start": 286,
+      "end": 291,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_19",
+    "incident": "DFX",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "74cb63fea67fbf9feb9691545211e9a54915ecf7736d28bc48e07df7c6e582f8",
+    "size": 145,
+    "source": {
+      "path": "source/Curve.sol",
+      "start": 531,
+      "end": 535,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_19",
+    "incident": "DFX",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "2ebb9fa846b96739bdae09445b772e0b10f319cb21eaa0ef4819eedec8e6bb86",
+    "size": 1785,
+    "source": {
+      "path": "source/Curve.sol",
+      "start": 634,
+      "end": 669,
+      "method": "exact",
+      "declared_spdx": "MIT"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_20",
+    "incident": "TheDAO",
+    "excerpt": "excerpt_1.sol",
+    "sha256": "e82c439aecc2d090f354d5e209dad8c78795c0160496ebf2002eee9232a65191",
+    "size": 478,
+    "source": {
+      "path": "source/TheDAO.sol",
+      "start": 1058,
+      "end": 1068,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_20",
+    "incident": "TheDAO",
+    "excerpt": "excerpt_2.sol",
+    "sha256": "1c789714c27950b3b45663de9f53cc434748b183328257a2f0695fba2cf9711e",
+    "size": 354,
+    "source": {
+      "path": "source/TheDAO.sol",
+      "start": 194,
+      "end": 203,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  },
+  {
+    "case": "case_20",
+    "incident": "TheDAO",
+    "excerpt": "excerpt_3.sol",
+    "sha256": "183319b4b7206607baabfb02b72d8f41104835f1536230b260a3430ccf0f350f",
+    "size": 2848,
+    "source": {
+      "path": "source/TheDAO.sol",
+      "start": 941,
+      "end": 1013,
+      "method": "exact",
+      "declared_spdx": "NO SPDX FOUND"
+    },
+    "alternatives": []
+  }
+]

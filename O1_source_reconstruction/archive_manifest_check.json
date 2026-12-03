@@ -1,0 +1,11 @@
+{
+  "archived_input_archive": "testing_inputs.update(7).zip",
+  "archive_sha256": "cda8aa3efaf327964f92c1e5a2842c0f47cf9d6ad8ae72f477a366bfc4344aa8",
+  "scope": "All .sol and .vy excerpt_N files under A, C-LM and C-VLM, compared by path, size and SHA-256 with excerpt_manifest.json.",
+  "expected_files": 270,
+  "archive_files": 270,
+  "matches": 270,
+  "unique_case_excerpt_pairs": 90,
+  "manifest_report_location_matches": 90,
+  "note": "This audit compares the supplied archive and manifest. The accompanying public verification report records the author's live retrieval run; this audit did not itself issue Etherscan requests."
+}

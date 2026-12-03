@@ -1,0 +1,34 @@
+O1: independent public-source retrieval test
+
+Requires Python 3 and an Etherscan API key. No third-party Python packages.
+Run python3 retrieve_and_verify.py. Enter the key locally when prompted, or
+set ETHERSCAN_API_KEY in your environment. The key is not included in reports.
+The script does not read your original Desktop evidence. Default output:
+~/Desktop/O1_public_verified. Do not publish downloaded source files unless
+redistribution terms permit it. The package itself contains no source excerpts.
+
+The manifest is derived from the previously verified local reconstruction.
+Candidate addresses are drawn from the historical provenance records; they
+are not all independently confirmed. Current proxy implementation addresses
+are not automatically accepted. Full-source SHA-256 matches are preferred;
+if only the selected lines match, the report explicitly distinguishes this.
+Every reconstructed excerpt must match both its archived size and SHA-256.
+Unresolved files are reported, not substituted with different code.
+This tests retrieval and extraction, not permission to redistribute or model
+rerun reproducibility. It may require further candidate/path corrections.
+API reference: https://docs.etherscan.io/api-reference/endpoint/getsourcecode
+
+V2 update (2026-12-03)
+Two historical implementation candidates added:
+Pawnfi: 0x85018cf6f53c8bbd03c3137e71f4fca226cda92c
+  https://crypto.training/hacks/2023-06-pawnfi/
+SuperRare: 0xffb512b9176d527c5d32189c3e310ed4ab2bb9ec
+  https://crypto.training/hacks/2025-07-superrare/
+  https://www.sicherheight.io/case-studies/superrare-token-exploit-investigation-report
+Candidate addresses must pass the original archived excerpt hash checks.
+Repeated --case flags allow targeted retries. A hash-checked search of shifted
+line ranges is available if original ranges fail. The report records matched
+ranges and source filenames. No local original source files are used.
+Targeted retry (separate output):
+python3 retrieve_and_verify.py --case case_03 --case case_07 --output ~/Desktop/O1_public_retry
+Full run: python3 retrieve_and_verify.py --output ~/Desktop/O1_public_verified_v2

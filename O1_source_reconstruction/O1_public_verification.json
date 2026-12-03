@@ -1,0 +1,1964 @@
+{
+  "source_files": [
+    {
+      "case": "case_01",
+      "path": "source/SorbettoFragola.sol",
+      "address": "0xc4ff55a4329f84f9bf0f5619998ab570481ebb48",
+      "api_file_name": "SorbettoFragola",
+      "contract_name": "SorbettoFragola",
+      "expected_source_sha256": "6088ea4a2700e18890b6afd1db2f7cd1e170a864413f79772e4dda9c13993f6a",
+      "retrieved_source_sha256": "6088ea4a2700e18890b6afd1db2f7cd1e170a864413f79772e4dda9c13993f6a",
+      "full_source_hash_match": true,
+      "excerpts_verified": 8,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 1564,
+          "end": 1573,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 1661,
+          "end": 1661,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 2426,
+          "end": 2460,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 2463,
+          "end": 2484,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_5.sol",
+          "start": 2727,
+          "end": 2749,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_6.sol",
+          "start": 2751,
+          "end": 2755,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_7.sol",
+          "start": 2765,
+          "end": 2783,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_8.sol",
+          "start": 2786,
+          "end": 2803,
+          "method": "normalise_CRLF",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_02",
+      "path": "source/Staking.sol",
+      "address": "0x759c6de5bca9ade8a1a2719a31553c4b7de02539",
+      "api_file_name": "contracts/Staking.sol",
+      "contract_name": "FloorStaking",
+      "expected_source_sha256": "72b8c7da73f302811e16df2a9e728f40c628086c07592d51742a16cd6e957ebc",
+      "retrieved_source_sha256": "72b8c7da73f302811e16df2a9e728f40c628086c07592d51742a16cd6e957ebc",
+      "full_source_hash_match": true,
+      "excerpts_verified": 5,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 170,
+          "end": 191,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 221,
+          "end": 242,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 252,
+          "end": 264,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 29,
+          "end": 34,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_5.sol",
+          "start": 88,
+          "end": 115,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_03",
+      "path": "source/ApeStaking.sol",
+      "address": "0x85018cf6f53c8bbd03c3137e71f4fca226cda92c",
+      "api_file_name": "contracts/ApeStaking.sol",
+      "contract_name": "ApeStaking",
+      "expected_source_sha256": "2b3ecdd579c1d3b525785f943c7b74254c82d3841438e4dd68879e56cbec669d",
+      "retrieved_source_sha256": "2b3ecdd579c1d3b525785f943c7b74254c82d3841438e4dd68879e56cbec669d",
+      "full_source_hash_match": true,
+      "excerpts_verified": 6,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 260,
+          "end": 296,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 298,
+          "end": 312,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 321,
+          "end": 358,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 425,
+          "end": 464,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_5.sol",
+          "start": 528,
+          "end": 570,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_6.sol",
+          "start": 750,
+          "end": 754,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_03",
+      "path": "source/IApePool.sol",
+      "address": "0x85018cf6f53c8bbd03c3137e71f4fca226cda92c",
+      "api_file_name": "contracts/interfaces/IApePool.sol",
+      "contract_name": "ApeStaking",
+      "expected_source_sha256": "d0ad7d0ea1bd2a23a78f4ac2b53fb61cfd8ee020060258b89a5d99439a2279e8",
+      "retrieved_source_sha256": "d0ad7d0ea1bd2a23a78f4ac2b53fb61cfd8ee020060258b89a5d99439a2279e8",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_7.sol",
+          "start": 46,
+          "end": 46,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_04",
+      "path": "source/DePayRouterV1.sol",
+      "address": "0xae60ac8e69414c2dc362d0e6a03af643d1d85b92",
+      "api_file_name": "DePayRouterV1",
+      "contract_name": "DePayRouterV1",
+      "expected_source_sha256": "5cbc177b99a782b10747939446dc426456b136275ed710b0101d20f2ee92aa28",
+      "retrieved_source_sha256": "5cbc177b99a782b10747939446dc426456b136275ed710b0101d20f2ee92aa28",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 743,
+          "end": 764,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 784,
+          "end": 810,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 812,
+          "end": 814,
+          "method": "normalise_CRLF",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_05",
+      "path": "source/AudiusAdminUpgradeabilityProxy.sol",
+      "address": "0x4deca517d6817b6510798b7328f2314d3003abac",
+      "api_file_name": "AudiusAdminUpgradeabilityProxy",
+      "contract_name": "AudiusAdminUpgradeabilityProxy",
+      "expected_source_sha256": "36e1f7378013ef74aa64b001a86d680c09f2a32d8cedf2388356fde791100541",
+      "retrieved_source_sha256": "36e1f7378013ef74aa64b001a86d680c09f2a32d8cedf2388356fde791100541",
+      "full_source_hash_match": true,
+      "excerpts_verified": 2,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 117,
+          "end": 164,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 208,
+          "end": 268,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_05",
+      "path": "source/Governance.sol",
+      "address": "0x35dd16dfa4ea1522c29ddd087e8f076cad0ae5e8",
+      "api_file_name": "Governance",
+      "contract_name": "Governance",
+      "expected_source_sha256": "471b039c7422555a3fb5a050c45a0c43da14aab69413310c1186144a7f98dce5",
+      "retrieved_source_sha256": "471b039c7422555a3fb5a050c45a0c43da14aab69413310c1186144a7f98dce5",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 406,
+          "end": 452,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 466,
+          "end": 494,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_5.sol",
+          "start": 5430,
+          "end": 5466,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_06",
+      "path": "source/src/modules/atomic-queue/AtomicQueue.sol",
+      "address": "0xd45884b592e316eb816199615a95c182f75dea07",
+      "api_file_name": "src/modules/atomic-queue/AtomicQueue.sol",
+      "contract_name": "AtomicQueue",
+      "expected_source_sha256": "bb151382c52d92b7947fb98723dd60380c44ed5edf5e5483beed2ab2100be29f",
+      "retrieved_source_sha256": "bb151382c52d92b7947fb98723dd60380c44ed5edf5e5483beed2ab2100be29f",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 157,
+          "end": 174,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 190,
+          "end": 246,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 37,
+          "end": 42,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_06",
+      "path": "source/src/modules/atomic-queue/IAtomicSolver.sol",
+      "address": "0xd45884b592e316eb816199615a95c182f75dea07",
+      "api_file_name": "src/modules/atomic-queue/IAtomicSolver.sol",
+      "contract_name": "AtomicQueue",
+      "expected_source_sha256": "0c561124046b7fe07f34b9df914b73dce833bb0316945a2d57575856b35defc4",
+      "retrieved_source_sha256": "0c561124046b7fe07f34b9df914b73dce833bb0316945a2d57575856b35defc4",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 18,
+          "end": 25,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_07",
+      "path": "source/MerkleProof.sol",
+      "address": "0xffb512b9176d527c5d32189c3e310ed4ab2bb9ec",
+      "api_file_name": "lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol",
+      "contract_name": "RareStakingV1",
+      "expected_source_sha256": "a174525c74ab5d2f066206ec9cebb6b3c618384c53ec35ad224ac1fbbf06b3f0",
+      "retrieved_source_sha256": "a174525c74ab5d2f066206ec9cebb6b3c618384c53ec35ad224ac1fbbf06b3f0",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 45,
+          "end": 63,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_07",
+      "path": "source/RareStakingV1.sol",
+      "address": "0xffb512b9176d527c5d32189c3e310ed4ab2bb9ec",
+      "api_file_name": "src/RareStakingV1.sol",
+      "contract_name": "RareStakingV1",
+      "expected_source_sha256": "a461e5c6a5770f44a445344c1fbc059638220a0a14df9bb416a571ba18a3b2f6",
+      "retrieved_source_sha256": "a461e5c6a5770f44a445344c1fbc059638220a0a14df9bb416a571ba18a3b2f6",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 142,
+          "end": 160,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 162,
+          "end": 176,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 178,
+          "end": 184,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_08",
+      "path": "source/DVM.sol",
+      "address": "0x2bbd66fc4898242bdbd2583bbe1d76e8b8f71445",
+      "api_file_name": "DVM",
+      "contract_name": "DVM",
+      "expected_source_sha256": "ede1f33815ffc9197cdba70c6a57b6a6703b0cdbb4860ab166ba65ef6e213ddd",
+      "retrieved_source_sha256": "ede1f33815ffc9197cdba70c6a57b6a6703b0cdbb4860ab166ba65ef6e213ddd",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 1217,
+          "end": 1275,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 1415,
+          "end": 1465,
+          "method": "normalise_CRLF",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 22,
+          "end": 45,
+          "method": "normalise_CRLF",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_09",
+      "path": "source/ERC4626Upgradeable.sol",
+      "address": "0x3747484567119592ff6841df399cf679955a111a",
+      "api_file_name": "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC4626Upgradeable.sol",
+      "contract_name": "Staking",
+      "expected_source_sha256": "8637bdc6e7b95905b4d4bb9d94006e8a6e6370a4593571792f47f4b39f215b76",
+      "retrieved_source_sha256": "8637bdc6e7b95905b4d4bb9d94006e8a6e6370a4593571792f47f4b39f215b76",
+      "full_source_hash_match": true,
+      "excerpts_verified": 2,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 142,
+          "end": 150,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 230,
+          "end": 247,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_09",
+      "path": "source/Staking.sol",
+      "address": "0x3747484567119592ff6841df399cf679955a111a",
+      "api_file_name": "contracts/Staking.sol",
+      "contract_name": "Staking",
+      "expected_source_sha256": "f770434f703a33c3ce967afca74337b3b7a466c3e36cf086d47385135c370cae",
+      "retrieved_source_sha256": "f770434f703a33c3ce967afca74337b3b7a466c3e36cf086d47385135c370cae",
+      "full_source_hash_match": true,
+      "excerpts_verified": 2,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 337,
+          "end": 351,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 355,
+          "end": 380,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_10",
+      "path": "source/ConnectorDeleverageParaswap.sol",
+      "address": "0x9f54e8eaa9658316bb8006e03fff1cb191aafbe6",
+      "api_file_name": "contracts/connectors/ConnectorDeleverageParaswap.sol",
+      "contract_name": "ConnectorDeleverageParaswap",
+      "expected_source_sha256": "4771cc943777040b0a58ac036e37da51dea14b10fc24f34c3131eca04f74c8ed",
+      "retrieved_source_sha256": "4771cc943777040b0a58ac036e37da51dea14b10fc24f34c3131eca04f74c8ed",
+      "full_source_hash_match": true,
+      "excerpts_verified": 4,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 111,
+          "end": 114,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 257,
+          "end": 267,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 331,
+          "end": 346,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 80,
+          "end": 83,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_10",
+      "path": "source/Interfaces.sol",
+      "address": "0x9f54e8eaa9658316bb8006e03fff1cb191aafbe6",
+      "api_file_name": "contracts/Interfaces.sol",
+      "contract_name": "ConnectorDeleverageParaswap",
+      "expected_source_sha256": "9b382c4a91fef58294fee59091693925fd736e7843b1227677add67115f4b431",
+      "retrieved_source_sha256": "9b382c4a91fef58294fee59091693925fd736e7843b1227677add67115f4b431",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_5.sol",
+          "start": 18,
+          "end": 18,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_11",
+      "path": "source/MigrateTroveZap.sol",
+      "address": "0xcc7218100da61441905e0c327749972e3cbee9ee",
+      "api_file_name": "contracts/zaps/MigrateTroveZap.sol",
+      "contract_name": "MigrateTroveZap",
+      "expected_source_sha256": "9cd20926b5bf74adea15725a8d387e0a76353ca7f880234d05a63555adc2eebf",
+      "retrieved_source_sha256": "9cd20926b5bf74adea15725a8d387e0a76353ca7f880234d05a63555adc2eebf",
+      "full_source_hash_match": true,
+      "excerpts_verified": 2,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 62,
+          "end": 83,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 86,
+          "end": 118,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_12",
+      "path": "source/controller-v4.sol",
+      "address": "0x6847259b2b3a4c17e7c43c54409810af48ba5210",
+      "api_file_name": "src/controller-v4.sol",
+      "contract_name": "ControllerV4",
+      "expected_source_sha256": "a8137d55dc3939266db3810d9ffa32cb225b9f3649e048bde4bdc160227322cd",
+      "retrieved_source_sha256": "a8137d55dc3939266db3810d9ffa32cb225b9f3649e048bde4bdc160227322cd",
+      "full_source_hash_match": true,
+      "excerpts_verified": 2,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 243,
+          "end": 246,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 249,
+          "end": 334,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_13",
+      "path": "source/CRVStrategyStableMainnet.sol",
+      "address": "0xd55ada00494d96ce1029c201425249f9dfd216cc",
+      "api_file_name": "CRVStrategyStableMainnet",
+      "contract_name": "CRVStrategyStableMainnet",
+      "expected_source_sha256": "62111536a6143e4a269a172e45761f5a2c22d0aea578d75518d055c2471726e6",
+      "retrieved_source_sha256": "62111536a6143e4a269a172e45761f5a2c22d0aea578d75518d055c2471726e6",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 1003,
+          "end": 1030,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 1070,
+          "end": 1078,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 830,
+          "end": 837,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_13",
+      "path": "source/Curve_Valuation_Pool.vy",
+      "address": "0xbbc81d23ea2c3ec7e56d39296f0cbb648873a5d3",
+      "api_file_name": "Vyper_contract",
+      "contract_name": "Vyper_contract",
+      "expected_source_sha256": "5eeda9ffea88a643f8a22773c4917d69769edc69073415e1d47fdf98680a26bc",
+      "retrieved_source_sha256": "5eeda9ffea88a643f8a22773c4917d69769edc69073415e1d47fdf98680a26bc",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_4.vy",
+          "start": 285,
+          "end": 291,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_13",
+      "path": "source/Curve_Y_Pool.vy",
+      "address": "0x45f783cce6b7ff23b2ab2d70e416cdb7d6055f51",
+      "api_file_name": "Vyper_contract",
+      "contract_name": "Vyper_contract",
+      "expected_source_sha256": "ee3a30e07f2e1a5f02e9f758972dfb62ded9df0ec010e30e8de9ecbc9bfa5f03",
+      "retrieved_source_sha256": "ee3a30e07f2e1a5f02e9f758972dfb62ded9df0ec010e30e8de9ecbc9bfa5f03",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_5.vy",
+          "start": 426,
+          "end": 461,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_13",
+      "path": "source/Harvest_Vault.sol",
+      "address": "0x9b3be0cc5dd26fd0254088d03d8206792715588b",
+      "api_file_name": "Vault",
+      "contract_name": "Vault",
+      "expected_source_sha256": "1ff5ead8d063c2d358fc05b9a7303e5c900dadd37cfb5c9ab63e8cd5ffa22ae6",
+      "retrieved_source_sha256": "1ff5ead8d063c2d358fc05b9a7303e5c900dadd37cfb5c9ab63e8cd5ffa22ae6",
+      "full_source_hash_match": true,
+      "excerpts_verified": 2,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_6.sol",
+          "start": 1444,
+          "end": 1452,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_7.sol",
+          "start": 1461,
+          "end": 1489,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_14",
+      "path": "source/caliber/src/caliber/Caliber.sol",
+      "address": "0x06147e073b854521c7b778280e7d7dbafb2d4898",
+      "api_file_name": "src/caliber/Caliber.sol",
+      "contract_name": "Caliber",
+      "expected_source_sha256": "19adf298f29a4c6ae26506224306ef914986b238aa2ac187dca0ee9036e0f608",
+      "retrieved_source_sha256": "19adf298f29a4c6ae26506224306ef914986b238aa2ac187dca0ee9036e0f608",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 331,
+          "end": 345,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 726,
+          "end": 783,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 863,
+          "end": 886,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_14",
+      "path": "source/machine/src/libraries/MachineUtils.sol",
+      "address": "0xe10572ea8e9ed9cc7f9a528da3856a5caa26c7bf",
+      "api_file_name": "src/libraries/MachineUtils.sol",
+      "contract_name": "Machine",
+      "expected_source_sha256": "13e18a7e25e3fe51c9da3885dc1b658a1c8edc47d8c445a793552a1d8b2587c6",
+      "retrieved_source_sha256": "13e18a7e25e3fe51c9da3885dc1b658a1c8edc47d8c445a793552a1d8b2587c6",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 33,
+          "end": 37,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_14",
+      "path": "source/machine/src/machine/Machine.sol",
+      "address": "0xe10572ea8e9ed9cc7f9a528da3856a5caa26c7bf",
+      "api_file_name": "src/machine/Machine.sol",
+      "contract_name": "Machine",
+      "expected_source_sha256": "adf11edcb4112f1e84674dd8f89ea33a5c3d9a502e3632221aec996e69aab959",
+      "retrieved_source_sha256": "adf11edcb4112f1e84674dd8f89ea33a5c3d9a502e3632221aec996e69aab959",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_5.sol",
+          "start": 392,
+          "end": 404,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_15",
+      "path": "source/IndexPool.sol",
+      "address": "0x5bd628141c62a901e0a83e630ce5fafa95bbdee4",
+      "api_file_name": "temp-contracts/balancer/IndexPool.sol",
+      "contract_name": "IndexPool",
+      "expected_source_sha256": "7d050182b22c945b56aa25148ec0f10ec1d46268bba54737516f930c7de3a145",
+      "retrieved_source_sha256": "7d050182b22c945b56aa25148ec0f10ec1d46268bba54737516f930c7de3a145",
+      "full_source_hash_match": true,
+      "excerpts_verified": 4,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 1316,
+          "end": 1347,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 289,
+          "end": 308,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 349,
+          "end": 401,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 936,
+          "end": 968,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_15",
+      "path": "source/MarketCapSqrtController.sol",
+      "address": "0x120c6956d292b800a835cb935c9dd326bdb4e011",
+      "api_file_name": "temp-contracts/MarketCapSqrtController.sol",
+      "contract_name": "MarketCapSqrtController",
+      "expected_source_sha256": "224d774f0986d3a8cb4621b1975097190444ce72c15ab365f29a87426fb585f6",
+      "retrieved_source_sha256": "224d774f0986d3a8cb4621b1975097190444ce72c15ab365f29a87426fb585f6",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_5.sol",
+          "start": 397,
+          "end": 413,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_6.sol",
+          "start": 433,
+          "end": 480,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_7.sol",
+          "start": 614,
+          "end": 627,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_16",
+      "path": "source/ElasticERC20.sol",
+      "address": "0xb40b6608b2743e691c9b54ddbdee7bf03cd79f1c",
+      "api_file_name": "contracts/ElasticERC20.sol",
+      "contract_name": "UZD",
+      "expected_source_sha256": "64f50de8bf56b34daccb16b1b36b14f15680ba600ff472ab097d1297d016b620",
+      "retrieved_source_sha256": "64f50de8bf56b34daccb16b1b36b14f15680ba600ff472ab097d1297d016b620",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 33,
+          "end": 48,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_16",
+      "path": "source/IAssetPriceOracle.sol",
+      "address": "0xb40b6608b2743e691c9b54ddbdee7bf03cd79f1c",
+      "api_file_name": "contracts/interfaces/IAssetPriceOracle.sol",
+      "contract_name": "UZD",
+      "expected_source_sha256": "2a6a1e23080b968166610a94a1950a8f852f6ca74215e15a895db04fc49b9622",
+      "retrieved_source_sha256": "2a6a1e23080b968166610a94a1950a8f852f6ca74215e15a895db04fc49b9622",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 4,
+          "end": 6,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_16",
+      "path": "source/PricableAsset.sol",
+      "address": "0xb40b6608b2743e691c9b54ddbdee7bf03cd79f1c",
+      "api_file_name": "contracts/PricableAsset.sol",
+      "contract_name": "UZD",
+      "expected_source_sha256": "e9bad4fd9d6837c0abf7f2e3aa5fdb5f31035a4e235eb91680747522c284345d",
+      "retrieved_source_sha256": "e9bad4fd9d6837c0abf7f2e3aa5fdb5f31035a4e235eb91680747522c284345d",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 16,
+          "end": 22,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 31,
+          "end": 38,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_5.sol",
+          "start": 40,
+          "end": 44,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_16",
+      "path": "source/ZunamiElasticRigidVault.sol",
+      "address": "0xb40b6608b2743e691c9b54ddbdee7bf03cd79f1c",
+      "api_file_name": "contracts/ZunamiElasticRigidVault.sol",
+      "contract_name": "UZD",
+      "expected_source_sha256": "e9836c14761f16d7a497d2e031696cd981e7a3e37d53abfd5b20c9f9926020ed",
+      "retrieved_source_sha256": "e9836c14761f16d7a497d2e031696cd981e7a3e37d53abfd5b20c9f9926020ed",
+      "full_source_hash_match": true,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_6.sol",
+          "start": 57,
+          "end": 59,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_17",
+      "path": "source/savingsmodule/SavingsModule.sol",
+      "address": "0x1cec0e358f882733c5ecc028d8a0c24baee02004",
+      "api_file_name": "SavingsModule",
+      "contract_name": "SavingsModule",
+      "expected_source_sha256": "1930a8318b134f1ee65824809e9e99600d0e51d962037e90583fa7cd3d405381",
+      "retrieved_source_sha256": "1930a8318b134f1ee65824809e9e99600d0e51d962037e90583fa7cd3d405381",
+      "full_source_hash_match": true,
+      "excerpts_verified": 4,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 1996,
+          "end": 2004,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 1940,
+          "end": 1994,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 1736,
+          "end": 1739,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_4.sol",
+          "start": 2224,
+          "end": 2233,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_18",
+      "path": "source/FNFTHandler.sol",
+      "address": "0x2320a28f52334d62622cc2eafa15de55f9987ed9",
+      "api_file_name": "contracts/FNFTHandler.sol",
+      "contract_name": "Revest",
+      "expected_source_sha256": "5050cc5a04be4d4c1b584c3964a25430ac32638da9a0d8a144959eb7ad50ae22",
+      "retrieved_source_sha256": "f3509df24ee9f84f0da6e1d0f7ae1f0c892eb694ac35a1f66911c603e1628639",
+      "full_source_hash_match": false,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 40,
+          "end": 44,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_18",
+      "path": "source/Revest.sol",
+      "address": "0x2320a28f52334d62622cc2eafa15de55f9987ed9",
+      "api_file_name": "contracts/Revest.sol",
+      "contract_name": "Revest",
+      "expected_source_sha256": "7d6cdcdf35cd8c78188656ac76a6ae2d74b10ac4b00b48591b5991578aa6ad70",
+      "retrieved_source_sha256": "0342e2f35f29ff9840cefbde514b938f63053840d8326621fb8eb25ab0ce6977",
+      "full_source_hash_match": false,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 235,
+          "end": 297,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_18",
+      "path": "source/TokenVault.sol",
+      "address": "0xa81bd16aa6f6b25e66965a2f842e9c806c0aa11f",
+      "api_file_name": "contracts/TokenVault.sol",
+      "contract_name": "TokenVault",
+      "expected_source_sha256": "06786369bd8f7f9b8417b4530e1e938ab8940bcf33a09c710055eb73b6a80691",
+      "retrieved_source_sha256": "bc348e939be244d2de9a8151883f1cbcd3eb1cd792359a4a0ad45582e348f57a",
+      "full_source_hash_match": false,
+      "excerpts_verified": 1,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 190,
+          "end": 202,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_19",
+      "path": "source/Curve.sol",
+      "address": "0x46161158b1947d9149e066d6d31af1283b2d377c",
+      "api_file_name": "contracts/Curve.sol",
+      "contract_name": "Curve",
+      "expected_source_sha256": "f690e329180d460ccbf87c0f5e3cf1feb4edd14f5b9e2c671b16fd550c68037e",
+      "retrieved_source_sha256": "f690e329180d460ccbf87c0f5e3cf1feb4edd14f5b9e2c671b16fd550c68037e",
+      "full_source_hash_match": true,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 286,
+          "end": 291,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 531,
+          "end": 535,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 634,
+          "end": 669,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    },
+    {
+      "case": "case_20",
+      "path": "source/TheDAO.sol",
+      "address": "0xbb9bc244d798123fde783fcc1c72d3bb8c189413",
+      "api_file_name": "DAO",
+      "contract_name": "DAO",
+      "expected_source_sha256": "fd62eaa8b54bc7ad92b510b16cd70d635433a4ba153cc6e04462542bae8596ba",
+      "retrieved_source_sha256": "e5e44d84e431df73deb670397023470fc120f79c917c31d08c8be7c7638b05c2",
+      "full_source_hash_match": false,
+      "excerpts_verified": 3,
+      "excerpt_locations": [
+        {
+          "excerpt": "excerpt_1.sol",
+          "start": 1058,
+          "end": 1068,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_2.sol",
+          "start": 194,
+          "end": 203,
+          "method": "exact",
+          "shifted": false
+        },
+        {
+          "excerpt": "excerpt_3.sol",
+          "start": 941,
+          "end": 1013,
+          "method": "exact",
+          "shifted": false
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "case": "case_01",
+      "address": "0xc4ff55a4329f84f9bf0f5619998ab570481ebb48",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "SorbettoFragola",
+          "implementation": "",
+          "file_names": [
+            "SorbettoFragola"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_02",
+      "address": "0x759c6de5bca9ade8a1a2719a31553c4b7de02539",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "FloorStaking",
+          "implementation": "",
+          "file_names": [
+            "contracts/Staking.sol",
+            "contracts/libraries/SafeMath.sol",
+            "contracts/libraries/SafeERC20.sol",
+            "contracts/interfaces/IERC20.sol",
+            "contracts/interfaces/IsFLOOR.sol",
+            "contracts/interfaces/IgFLOOR.sol",
+            "contracts/interfaces/IDistributor.sol",
+            "contracts/types/FloorAccessControlled.sol",
+            "contracts/interfaces/IFloorAuthority.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_03",
+      "address": "0x85018cf6f53c8bbd03c3137e71f4fca226cda92c",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "ApeStaking",
+          "implementation": "",
+          "file_names": [
+            "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/access/IAccessControlUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+            "@openzeppelin/contracts-upgradeable/security/ReentrancyGuardUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/draft-IERC20PermitUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC20/IERC20Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC20/utils/SafeERC20Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC721/IERC721ReceiverUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC721/IERC721Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC721/utils/ERC721HolderUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/introspection/IERC165Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/math/MathUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/StringsUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/structs/EnumerableSetUpgradeable.sol",
+            "contracts/ApeStaking.sol",
+            "contracts/ApeStakingStorage.sol",
+            "contracts/interfaces/IApeCoinStaking.sol",
+            "contracts/interfaces/IApePool.sol",
+            "contracts/interfaces/INftGateway.sol",
+            "contracts/interfaces/IPTokenApeStaking.sol",
+            "contracts/interfaces/ITokenLending.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_04",
+      "address": "0xae60ac8e69414c2dc362d0e6a03af643d1d85b92",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "DePayRouterV1",
+          "implementation": "0xe04b08dfc6caa0f4ec523a3ae283ece7efe00019",
+          "file_names": [
+            "DePayRouterV1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_05",
+      "address": "0x4deca517d6817b6510798b7328f2314d3003abac",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "AudiusAdminUpgradeabilityProxy",
+          "implementation": "0x1c91af03a390b4c619b444425b3119e553b5b44b",
+          "file_names": [
+            "AudiusAdminUpgradeabilityProxy"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_05",
+      "address": "0x35dd16dfa4ea1522c29ddd087e8f076cad0ae5e8",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "Governance",
+          "implementation": "",
+          "file_names": [
+            "Governance"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_06",
+      "address": "0xd45884b592e316eb816199615a95c182f75dea07",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "AtomicQueue",
+          "implementation": "",
+          "file_names": [
+            "src/modules/atomic-queue/AtomicQueue.sol",
+            "src/utils/Math.sol",
+            "lib/solmate/src/utils/SafeTransferLib.sol",
+            "lib/solmate/src/tokens/ERC20.sol",
+            "lib/solmate/src/utils/ReentrancyGuard.sol",
+            "src/modules/atomic-queue/IAtomicSolver.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_07",
+      "address": "0xffb512b9176d527c5d32189c3e310ed4ab2bb9ec",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "RareStakingV1",
+          "implementation": "",
+          "file_names": [
+            "src/RareStakingV1.sol",
+            "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+            "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/utils/ReentrancyGuardUpgradeable.sol",
+            "lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol",
+            "src/interfaces/IRareStaking.sol",
+            "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+            "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC1822.sol",
+            "lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Utils.sol",
+            "lib/openzeppelin-contracts/contracts/utils/cryptography/Hashes.sol",
+            "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+            "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+            "lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol",
+            "lib/openzeppelin-contracts/contracts/interfaces/IERC1967.sol",
+            "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+            "lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol",
+            "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+            "lib/openzeppelin-contracts/contracts/utils/Errors.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_08",
+      "address": "0x2bbd66fc4898242bdbd2583bbe1d76e8b8f71445",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "DVM",
+          "implementation": "",
+          "file_names": [
+            "DVM"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_09",
+      "address": "0x3747484567119592ff6841df399cf679955a111a",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "Staking",
+          "implementation": "",
+          "file_names": [
+            "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/access/IAccessControlUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/interfaces/IERC4626Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+            "@openzeppelin/contracts-upgradeable/security/ReentrancyGuardUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/draft-IERC20PermitUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC4626Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/IERC20MetadataUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC20/IERC20Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/token/ERC20/utils/SafeERC20Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/introspection/IERC165Upgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/math/MathUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/math/SafeMathUpgradeable.sol",
+            "@openzeppelin/contracts-upgradeable/utils/StringsUpgradeable.sol",
+            "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+            "contracts/interfaces/IDeposit.sol",
+            "contracts/interfaces/IWETH.sol",
+            "contracts/LiquidUnstakePool.sol",
+            "contracts/Staking.sol",
+            "contracts/Withdrawal.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_10",
+      "address": "0x9f54e8eaa9658316bb8006e03fff1cb191aafbe6",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "ConnectorDeleverageParaswap",
+          "implementation": "",
+          "file_names": [
+            "@aave/core-v3/contracts/flashloan/base/FlashLoanReceiverBase.sol",
+            "@aave/core-v3/contracts/flashloan/interfaces/IFlashLoanReceiver.sol",
+            "@aave/core-v3/contracts/interfaces/IPool.sol",
+            "@aave/core-v3/contracts/interfaces/IPoolAddressesProvider.sol",
+            "@aave/core-v3/contracts/interfaces/IPoolDataProvider.sol",
+            "@aave/core-v3/contracts/protocol/libraries/types/DataTypes.sol",
+            "@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+            "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+            "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+            "@openzeppelin/contracts/utils/Address.sol",
+            "@uniswap/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol",
+            "@uniswap/v3-periphery/contracts/interfaces/IQuoter.sol",
+            "@uniswap/v3-periphery/contracts/interfaces/ISwapRouter.sol",
+            "contracts/connectors/ConnectorDeleverageParaswap.sol",
+            "contracts/Interfaces.sol",
+            "contracts/libraries/DoughCore.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_11",
+      "address": "0xcc7218100da61441905e0c327749972e3cbee9ee",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "MigrateTroveZap",
+          "implementation": "",
+          "file_names": [
+            "contracts/zaps/MigrateTroveZap.sol",
+            "contracts/utils/Address.sol",
+            "contracts/access/Ownable.sol",
+            "contracts/utils/Context.sol",
+            "contracts/token/ERC20/IERC20.sol",
+            "contracts/token/ERC20/utils/SafeERC20.sol",
+            "contracts/token/ERC20/extensions/IERC20Permit.sol",
+            "contracts/interfaces/ITroveManager.sol",
+            "contracts/interfaces/IDebtToken.sol",
+            "contracts/interfaces/IBorrowerOperations.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_12",
+      "address": "0x6847259b2b3a4c17e7c43c54409810af48ba5210",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "ControllerV4",
+          "implementation": "",
+          "file_names": [
+            "src/pickle-swap.sol",
+            "src/lib/exponential.sol",
+            "src/lib/context.sol",
+            "src/lib/enumerableSet.sol",
+            "src/lib/owned.sol",
+            "src/lib/ownable.sol",
+            "src/lib/erc20.sol",
+            "src/lib/pausable.sol",
+            "src/lib/careful-math.sol",
+            "src/lib/safe-math.sol",
+            "src/lib/reentrancy-guard.sol",
+            "src/interfaces/usdt.sol",
+            "src/interfaces/jar.sol",
+            "src/interfaces/converter.sol",
+            "src/interfaces/compound.sol",
+            "src/interfaces/proxy.sol",
+            "src/interfaces/curve.sol",
+            "src/interfaces/uniswapv2.sol",
+            "src/interfaces/jar-converter.sol",
+            "src/interfaces/controller.sol",
+            "src/interfaces/masterchef.sol",
+            "src/interfaces/staking-rewards.sol",
+            "src/interfaces/weth.sol",
+            "src/interfaces/strategy.sol",
+            "src/interfaces/onesplit.sol",
+            "src/controller-v4.sol",
+            "src/voting/PicklesInTheCitadel.sol",
+            "src/proxy-logic/curve.sol",
+            "src/proxy-logic/uniswapv2.sol",
+            "src/tests/lib/hevm.sol",
+            "src/tests/lib/test-defi-base.sol",
+            "src/tests/lib/test-strategy-curve-farm-base.sol",
+            "src/tests/lib/user.sol",
+            "src/tests/lib/test-approx.sol",
+            "src/tests/lib/test-strategy-uni-farm-base.sol",
+            "src/tests/lib/test.sol",
+            "src/tests/lib/mock-erc20.sol",
+            "src/tests/pickle-swap.test.sol",
+            "src/tests/uni-curve-converter.sol",
+            "src/tests/strategies/curve/strategy-curve-scrv-v4_1.test.sol",
+            "src/tests/strategies/curve/strategy-curve-scrv-v3_2.test.sol",
+            "src/tests/strategies/curve/strategy-curve-3crv-v2.test.sol",
+            "src/tests/strategies/curve/strategy-curve-rencrv-v2.test.sol",
+            "src/tests/strategies/compound/strategy-cmpnd-dai-v2.sol",
+            "src/tests/strategies/uniswapv2/strategy-uni-eth-usdc-lp-v4.test.sol",
+            "src/tests/strategies/uniswapv2/strategy-uni-eth-dai-lp-v4.test.sol",
+            "src/tests/strategies/uniswapv2/strategy-uni-eth-usdt-lp-v4.test.sol",
+            "src/tests/strategies/uniswapv2/strategy-uni-eth-wbtc-lp-v2.test.sol",
+            "src/tests/staking-rewards.test.sol",
+            "src/tests/jar-converters/curve-uni.sol",
+            "src/tests/jar-converters/curve-curve.test.sol",
+            "src/tests/jar-converters/uni-uni.test.sol",
+            "src/tests/jar-converters/uni-curve.sol",
+            "src/uni-curve-converter.sol",
+            "src/strategies/curve/crv-locker.sol",
+            "src/strategies/curve/strategy-curve-rencrv-v2.sol",
+            "src/strategies/curve/strategy-curve-3crv-v2.sol",
+            "src/strategies/curve/strategy-curve-scrv-v3_2.sol",
+            "src/strategies/curve/scrv-voter.sol",
+            "src/strategies/curve/strategy-curve-scrv-v4_1.sol",
+            "src/strategies/strategy-curve-base.sol",
+            "src/strategies/compound/strategy-cmpd-dai-v2.sol",
+            "src/strategies/uniswapv2/strategy-uni-eth-wbtc-lp-v2.sol",
+            "src/strategies/uniswapv2/strategy-uni-eth-usdt-lp-v4.sol",
+            "src/strategies/uniswapv2/strategy-uni-eth-usdc-lp-v4.sol",
+            "src/strategies/uniswapv2/strategy-uni-eth-dai-lp-v4.sol",
+            "src/strategies/strategy-base.sol",
+            "src/strategies/strategy-uni-farm-base.sol",
+            "src/strategies/strategy-staking-rewards-base.sol",
+            "src/yield-farming/masterchef.sol",
+            "src/yield-farming/pickle-token.sol",
+            "src/staking-rewards.sol",
+            "src/pickle-jar.sol",
+            "src/governance/timelock.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_13",
+      "address": "0xd55ada00494d96ce1029c201425249f9dfd216cc",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "CRVStrategyStableMainnet",
+          "implementation": "",
+          "file_names": [
+            "CRVStrategyStableMainnet"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_13",
+      "address": "0xbbc81d23ea2c3ec7e56d39296f0cbb648873a5d3",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "Vyper_contract",
+          "implementation": "",
+          "file_names": [
+            "Vyper_contract"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_13",
+      "address": "0x45f783cce6b7ff23b2ab2d70e416cdb7d6055f51",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "Vyper_contract",
+          "implementation": "",
+          "file_names": [
+            "Vyper_contract"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_13",
+      "address": "0x9b3be0cc5dd26fd0254088d03d8206792715588b",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "Vault",
+          "implementation": "",
+          "file_names": [
+            "Vault"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_14",
+      "address": "0x06147e073b854521c7b778280e7d7dbafb2d4898",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "Caliber",
+          "implementation": "",
+          "file_names": [
+            "src/caliber/Caliber.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/access/manager/AccessManagedUpgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/utils/ReentrancyGuardUpgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC721/utils/ERC721HolderUpgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC1155/utils/ERC1155HolderUpgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/structs/EnumerableSet.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/IAccessManaged.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+            "src/libraries/DecimalsUtils.sol",
+            "src/libraries/Errors.sol",
+            "src/interfaces/IWeirollVM.sol",
+            "src/interfaces/ICoreRegistry.sol",
+            "src/interfaces/ICaliber.sol",
+            "src/interfaces/IMachineEndpoint.sol",
+            "src/interfaces/IMakinaGovernable.sol",
+            "src/interfaces/IOracleRegistry.sol",
+            "src/interfaces/ISwapModule.sol",
+            "src/utils/MakinaContext.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/IAuthority.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/AuthorityUtils.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/IAccessManager.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC721/IERC721Receiver.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/utils/introspection/ERC165Upgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC1155/IERC1155Receiver.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Errors.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/cryptography/Hashes.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+            "src/interfaces/IBridgeController.sol",
+            "src/interfaces/IMakinaContext.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/types/Time.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_14",
+      "address": "0xe10572ea8e9ed9cc7f9a528da3856a5caa26c7bf",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "Machine",
+          "implementation": "",
+          "file_names": [
+            "src/machine/Machine.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/structs/EnumerableMap.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/structs/EnumerableSet.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/utils/ReentrancyGuardUpgradeable.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+            "lib/wormhole-solidity-sdk/src/libraries/VaaLib.sol",
+            "src/interfaces/IBridgeAdapter.sol",
+            "src/interfaces/IBridgeController.sol",
+            "src/interfaces/ICaliber.sol",
+            "src/interfaces/IChainRegistry.sol",
+            "src/interfaces/IHubCoreRegistry.sol",
+            "src/interfaces/IMachine.sol",
+            "src/interfaces/IMachineEndpoint.sol",
+            "src/interfaces/IMachineShare.sol",
+            "src/interfaces/IOracleRegistry.sol",
+            "src/interfaces/IOwnable2Step.sol",
+            "src/interfaces/ITokenRegistry.sol",
+            "src/bridge/controller/BridgeController.sol",
+            "src/libraries/Errors.sol",
+            "src/libraries/DecimalsUtils.sol",
+            "src/utils/MakinaContext.sol",
+            "src/utils/MakinaGovernable.sol",
+            "src/libraries/MachineUtils.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+            "lib/wormhole-solidity-sdk/src/interfaces/IWormhole.sol",
+            "lib/wormhole-solidity-sdk/src/libraries/BytesParsing.sol",
+            "lib/wormhole-solidity-sdk/src/Utils.sol",
+            "src/interfaces/ISwapModule.sol",
+            "src/interfaces/ICoreRegistry.sol",
+            "src/interfaces/IMakinaGovernable.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/access/manager/AccessManagedUpgradeable.sol",
+            "src/interfaces/IBridgeAdapterFactory.sol",
+            "src/interfaces/IMakinaContext.sol",
+            "lib/wormhole-solidity-sdk/src/libraries/QueryResponse.sol",
+            "src/interfaces/ICaliberMailbox.sol",
+            "src/interfaces/IFeeManager.sol",
+            "src/interfaces/IPreDepositVault.sol",
+            "src/libraries/CaliberAccountingCCQ.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+            "lib/wormhole-solidity-sdk/src/constants/Common.sol",
+            "lib/wormhole-solidity-sdk/src/utils/Transfer.sol",
+            "lib/wormhole-solidity-sdk/src/utils/Revert.sol",
+            "lib/wormhole-solidity-sdk/src/utils/UniversalAddress.sol",
+            "lib/wormhole-solidity-sdk/src/utils/Keccak.sol",
+            "lib/wormhole-solidity-sdk/src/utils/EagerOps.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/IAuthority.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/AuthorityUtils.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/IAccessManager.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/IAccessManaged.sol",
+            "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+            "lib/wormhole-solidity-sdk/src/libraries/CoreBridge.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+            "lib/wormhole-solidity-sdk/src/interfaces/token/IERC20.sol",
+            "lib/wormhole-solidity-sdk/src/libraries/SafeERC20.sol",
+            "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/types/Time.sol",
+            "lib/wormhole-solidity-sdk/src/libraries/UncheckedIndexing.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_15",
+      "address": "0x120c6956d292b800a835cb935c9dd326bdb4e011",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "MarketCapSqrtController",
+          "implementation": "",
+          "file_names": [
+            "temp-contracts/interfaces/IIndexPool.sol",
+            "temp-contracts/interfaces/IPoolFactory.sol",
+            "@indexed-finance/proxies/contracts/interfaces/IDelegateCallProxyManager.sol",
+            "temp-contracts/interfaces/IPoolInitializer.sol",
+            "temp-contracts/interfaces/IUnboundTokenSeller.sol",
+            "temp-contracts/lib/Babylonian.sol",
+            "temp-contracts/lib/MCapSqrtLibrary.sol",
+            "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+            "@indexed-finance/uniswap-v2-oracle/contracts/lib/PriceLibrary.sol",
+            "@indexed-finance/uniswap-v2-oracle/contracts/lib/FixedPoint.sol",
+            "@indexed-finance/uniswap-v2-oracle/contracts/lib/UniswapV2OracleLibrary.sol",
+            "@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+            "@indexed-finance/uniswap-v2-oracle/contracts/lib/UniswapV2Library.sol",
+            "temp-contracts/MarketCapSortedTokenCategories.sol",
+            "@indexed-finance/uniswap-v2-oracle/contracts/interfaces/IIndexedUniswapV2Oracle.sol",
+            "temp-contracts/OwnableProxy.sol",
+            "@openzeppelin/contracts/GSN/Context.sol",
+            "temp-contracts/MarketCapSqrtController.sol",
+            "@indexed-finance/proxies/contracts/SaltyLib.sol",
+            "@openzeppelin/contracts/utils/Create2.sol",
+            "@indexed-finance/proxies/contracts/CodeHashes.sol",
+            "@openzeppelin/contracts/math/SafeMath.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_15",
+      "address": "0x5bd628141c62a901e0a83e630ce5fafa95bbdee4",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "IndexPool",
+          "implementation": "",
+          "file_names": [
+            "temp-contracts/balancer/BConst.sol",
+            "temp-contracts/balancer/BMath.sol",
+            "temp-contracts/balancer/BNum.sol",
+            "temp-contracts/balancer/BToken.sol",
+            "temp-contracts/balancer/IndexPool.sol",
+            "temp-contracts/interfaces/IIndexPool.sol",
+            "temp-contracts/interfaces/ICompLikeToken.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_16",
+      "address": "0xb40b6608b2743e691c9b54ddbdee7bf03cd79f1c",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "UZD",
+          "implementation": "",
+          "file_names": [
+            "contracts/UZD.sol",
+            "contracts/ZunamiElasticRigidVault.sol",
+            "contracts/RigidAddressSet.sol",
+            "contracts/ElasticRigidVault.sol",
+            "contracts/interfaces/IRedistributor.sol",
+            "@openzeppelin/contracts/access/AccessControl.sol",
+            "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+            "@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+            "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+            "@openzeppelin/contracts/utils/Address.sol",
+            "@openzeppelin/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+            "contracts/ElasticERC20RigidExtension.sol",
+            "contracts/interfaces/IElasticVault.sol",
+            "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+            "@openzeppelin/contracts/utils/math/Math.sol",
+            "contracts/ElasticERC20.sol",
+            "contracts/PricableAsset.sol",
+            "@openzeppelin/contracts/utils/Context.sol",
+            "contracts/interfaces/IAssetPriceOracle.sol",
+            "@openzeppelin/contracts/access/IAccessControl.sol",
+            "@openzeppelin/contracts/utils/Strings.sol",
+            "@openzeppelin/contracts/utils/introspection/ERC165.sol",
+            "@openzeppelin/contracts/utils/introspection/IERC165.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_17",
+      "address": "0x1cec0e358f882733c5ecc028d8a0c24baee02004",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "SavingsModule",
+          "implementation": "",
+          "file_names": [
+            "SavingsModule"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_18",
+      "address": "0x2320a28f52334d62622cc2eafa15de55f9987ed9",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "Revest",
+          "implementation": "",
+          "file_names": [
+            "contracts/Revest.sol",
+            "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+            "@openzeppelin/contracts/access/AccessControlEnumerable.sol",
+            "@openzeppelin/contracts/utils/introspection/ERC165Checker.sol",
+            "contracts/interfaces/IRevest.sol",
+            "contracts/interfaces/IAddressRegistry.sol",
+            "contracts/interfaces/ILockManager.sol",
+            "contracts/interfaces/IInterestHandler.sol",
+            "contracts/interfaces/ITokenVault.sol",
+            "contracts/interfaces/IRewardsHandler.sol",
+            "contracts/interfaces/IOracleDispatch.sol",
+            "contracts/interfaces/IOutputReceiver.sol",
+            "contracts/interfaces/IAddressLock.sol",
+            "contracts/utils/RevestAccessControl.sol",
+            "contracts/utils/RevestReentrancyGuard.sol",
+            "contracts/lib/IUnicryptV2Locker.sol",
+            "contracts/lib/IWETH.sol",
+            "contracts/FNFTHandler.sol",
+            "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+            "@openzeppelin/contracts/utils/Address.sol",
+            "@openzeppelin/contracts/access/AccessControl.sol",
+            "@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+            "@openzeppelin/contracts/utils/Context.sol",
+            "@openzeppelin/contracts/utils/Strings.sol",
+            "@openzeppelin/contracts/utils/introspection/ERC165.sol",
+            "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+            "contracts/interfaces/IRegistryProvider.sol",
+            "@openzeppelin/contracts/access/Ownable.sol",
+            "contracts/lib/uniswap/IUniswapV2Factory.sol",
+            "contracts/interfaces/IRevestToken.sol",
+            "contracts/interfaces/IFNFTHandler.sol",
+            "@openzeppelin/contracts/security/ReentrancyGuard.sol",
+            "@openzeppelin/contracts/token/ERC1155/ERC1155.sol",
+            "contracts/interfaces/IMetadataHandler.sol",
+            "@openzeppelin/contracts/token/ERC1155/IERC1155.sol",
+            "@openzeppelin/contracts/token/ERC1155/IERC1155Receiver.sol",
+            "@openzeppelin/contracts/token/ERC1155/extensions/IERC1155MetadataURI.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_18",
+      "address": "0xe952bda8c06481506e4731c4f54ced2d4ab81659",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "FNFTHandler",
+          "implementation": "",
+          "file_names": [
+            "contracts/FNFTHandler.sol",
+            "@openzeppelin/contracts/access/AccessControl.sol",
+            "@openzeppelin/contracts/security/ReentrancyGuard.sol",
+            "@openzeppelin/contracts/token/ERC1155/ERC1155.sol",
+            "contracts/interfaces/IRevest.sol",
+            "contracts/interfaces/IAddressRegistry.sol",
+            "contracts/interfaces/ILockManager.sol",
+            "contracts/interfaces/ITokenVault.sol",
+            "contracts/interfaces/IAddressLock.sol",
+            "contracts/utils/RevestAccessControl.sol",
+            "contracts/interfaces/IFNFTHandler.sol",
+            "contracts/interfaces/IMetadataHandler.sol",
+            "@openzeppelin/contracts/utils/Context.sol",
+            "@openzeppelin/contracts/utils/Strings.sol",
+            "@openzeppelin/contracts/utils/introspection/ERC165.sol",
+            "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+            "@openzeppelin/contracts/token/ERC1155/IERC1155.sol",
+            "@openzeppelin/contracts/token/ERC1155/IERC1155Receiver.sol",
+            "@openzeppelin/contracts/token/ERC1155/extensions/IERC1155MetadataURI.sol",
+            "@openzeppelin/contracts/utils/Address.sol",
+            "contracts/interfaces/IRegistryProvider.sol",
+            "@openzeppelin/contracts/access/Ownable.sol",
+            "contracts/lib/uniswap/IUniswapV2Factory.sol",
+            "contracts/interfaces/IRewardsHandler.sol",
+            "contracts/interfaces/IRevestToken.sol",
+            "contracts/interfaces/IInterestHandler.sol",
+            "@openzeppelin/contracts/token/ERC20/IERC20.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_18",
+      "address": "0xa81bd16aa6f6b25e66965a2f842e9c806c0aa11f",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "TokenVault",
+          "implementation": "",
+          "file_names": [
+            "contracts/TokenVault.sol",
+            "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+            "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+            "@openzeppelin/contracts/token/ERC1155/ERC1155.sol",
+            "contracts/interfaces/ITokenVault.sol",
+            "contracts/interfaces/ILockManager.sol",
+            "contracts/interfaces/IRevest.sol",
+            "contracts/interfaces/IOutputReceiver.sol",
+            "contracts/interfaces/IInterestHandler.sol",
+            "@openzeppelin/contracts/access/AccessControlEnumerable.sol",
+            "contracts/utils/RevestAccessControl.sol",
+            "@openzeppelin/contracts/utils/introspection/ERC165Checker.sol",
+            "@openzeppelin/contracts/utils/Address.sol",
+            "@openzeppelin/contracts/token/ERC1155/IERC1155.sol",
+            "@openzeppelin/contracts/token/ERC1155/IERC1155Receiver.sol",
+            "@openzeppelin/contracts/token/ERC1155/extensions/IERC1155MetadataURI.sol",
+            "@openzeppelin/contracts/utils/Context.sol",
+            "@openzeppelin/contracts/utils/introspection/ERC165.sol",
+            "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+            "contracts/interfaces/IRegistryProvider.sol",
+            "contracts/interfaces/IAddressRegistry.sol",
+            "@openzeppelin/contracts/access/Ownable.sol",
+            "contracts/lib/uniswap/IUniswapV2Factory.sol",
+            "@openzeppelin/contracts/access/AccessControl.sol",
+            "@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+            "@openzeppelin/contracts/utils/Strings.sol",
+            "contracts/interfaces/IRewardsHandler.sol",
+            "contracts/interfaces/IRevestToken.sol",
+            "contracts/interfaces/IFNFTHandler.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_19",
+      "address": "0x46161158b1947d9149e066d6d31af1283b2d377c",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "Curve",
+          "implementation": "0x17af88bcc6590bbad6ec29e4ba63e132cb572326",
+          "file_names": [
+            "contracts/Curve.sol",
+            "contracts/interfaces/IFlashCallback.sol",
+            "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+            "contracts/lib/ABDKMath64x64.sol",
+            "contracts/lib/FullMath.sol",
+            "contracts/lib/NoDelegateCall.sol",
+            "contracts/Orchestrator.sol",
+            "contracts/ProportionalLiquidity.sol",
+            "contracts/Swaps.sol",
+            "contracts/ViewLiquidity.sol",
+            "contracts/Storage.sol",
+            "contracts/MerkleProver.sol",
+            "contracts/interfaces/IFreeFromUpTo.sol",
+            "contracts/interfaces/ICurveFactory.sol",
+            "contracts/Structs.sol",
+            "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+            "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+            "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+            "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+            "contracts/CurveMath.sol",
+            "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+            "lib/openzeppelin-contracts/contracts/utils/Context.sol",
+            "contracts/interfaces/IOracle.sol",
+            "contracts/Assimilators.sol",
+            "contracts/interfaces/IAssimilator.sol",
+            "contracts/lib/UnsafeMath64x64.sol",
+            "lib/openzeppelin-contracts/contracts/utils/math/SafeMath.sol",
+            "contracts/CurveFactory.sol",
+            "lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+            "lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "case_20",
+      "address": "0xbb9bc244d798123fde783fcc1c72d3bb8c189413",
+      "error": null,
+      "records": [
+        {
+          "contract_name": "DAO",
+          "implementation": "",
+          "file_names": [
+            "DAO"
+          ]
+        }
+      ]
+    }
+  ],
+  "expected_unique_excerpts": 90,
+  "unique_excerpts_verified": 90,
+  "condition_files_written": 270,
+  "full_source_hash_matches": 33,
+  "source_files_expected": 37,
+  "complete": true
+}

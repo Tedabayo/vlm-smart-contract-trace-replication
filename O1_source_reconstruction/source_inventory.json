@@ -1,0 +1,221 @@
+{
+  "case_01": {
+    "incident": "Popsicle",
+    "source_files": {
+      "source/SorbettoFragola.sol": "6088ea4a2700e18890b6afd1db2f7cd1e170a864413f79772e4dda9c13993f6a"
+    },
+    "candidate_addresses": [
+      "0xc4ff55a4329f84f9bf0f5619998ab570481ebb48"
+    ]
+  },
+  "case_02": {
+    "incident": "FloorDAO",
+    "source_files": {
+      "source/Staking.sol": "72b8c7da73f302811e16df2a9e728f40c628086c07592d51742a16cd6e957ebc"
+    },
+    "candidate_addresses": [
+      "0x759c6de5bca9ade8a1a2719a31553c4b7de02539"
+    ]
+  },
+  "case_03": {
+    "incident": "Pawnfi",
+    "source_files": {
+      "source/ApeStaking.sol": "2b3ecdd579c1d3b525785f943c7b74254c82d3841438e4dd68879e56cbec669d",
+      "source/IApePool.sol": "d0ad7d0ea1bd2a23a78f4ac2b53fb61cfd8ee020060258b89a5d99439a2279e8"
+    },
+    "candidate_addresses": [
+      "0x85018cf6f53c8bbd03c3137e71f4fca226cda92c",
+      "0xbd02543126b0846d3acf8f49ff6c1aabceeb2662",
+      "0x0b89032e2722b103386adccae18b2f5d4986afa0"
+    ]
+  },
+  "case_04": {
+    "incident": "DePay",
+    "source_files": {
+      "source/DePayRouterV1.sol": "5cbc177b99a782b10747939446dc426456b136275ed710b0101d20f2ee92aa28"
+    },
+    "candidate_addresses": [
+      "0xae60ac8e69414c2dc362d0e6a03af643d1d85b92"
+    ]
+  },
+  "case_05": {
+    "incident": "Audius",
+    "source_files": {
+      "source/AudiusAdminUpgradeabilityProxy.sol": "36e1f7378013ef74aa64b001a86d680c09f2a32d8cedf2388356fde791100541",
+      "source/Governance.sol": "471b039c7422555a3fb5a050c45a0c43da14aab69413310c1186144a7f98dce5"
+    },
+    "candidate_addresses": [
+      "0x4deca517d6817b6510798b7328f2314d3003abac",
+      "0x35dd16dfa4ea1522c29ddd087e8f076cad0ae5e8",
+      "0x1c91af03a390b4c619b444425b3119e553b5b44b"
+    ]
+  },
+  "case_06": {
+    "incident": "EtherFiAtomicQueue",
+    "source_files": {
+      "source/src/modules/atomic-queue/AtomicQueue.sol": "bb151382c52d92b7947fb98723dd60380c44ed5edf5e5483beed2ab2100be29f",
+      "source/src/modules/atomic-queue/IAtomicSolver.sol": "0c561124046b7fe07f34b9df914b73dce833bb0316945a2d57575856b35defc4"
+    },
+    "candidate_addresses": [
+      "0xd45884b592e316eb816199615a95c182f75dea07"
+    ]
+  },
+  "case_07": {
+    "incident": "SuperRare",
+    "source_files": {
+      "source/MerkleProof.sol": "a174525c74ab5d2f066206ec9cebb6b3c618384c53ec35ad224ac1fbbf06b3f0",
+      "source/RareStakingV1.sol": "a461e5c6a5770f44a445344c1fbc059638220a0a14df9bb416a571ba18a3b2f6"
+    },
+    "candidate_addresses": [
+      "0xffb512b9176d527c5d32189c3e310ed4ab2bb9ec",
+      "0x2073111e6ebb6826f7e9c6192c6304aa5af5e340",
+      "0x3f4d749675b3e48bccd932033808a7079328eb48"
+    ]
+  },
+  "case_08": {
+    "incident": "DODO",
+    "source_files": {
+      "source/DVM.sol": "ede1f33815ffc9197cdba70c6a57b6a6703b0cdbb4860ab166ba65ef6e213ddd"
+    },
+    "candidate_addresses": [
+      "0x2bbd66fc4898242bdbd2583bbe1d76e8b8f71445",
+      "0x051ebd717311350f1684f89335bed4abd083a2b6"
+    ]
+  },
+  "case_09": {
+    "incident": "MetaPool",
+    "source_files": {
+      "source/ERC4626Upgradeable.sol": "8637bdc6e7b95905b4d4bb9d94006e8a6e6370a4593571792f47f4b39f215b76",
+      "source/Staking.sol": "f770434f703a33c3ce967afca74337b3b7a466c3e36cf086d47385135c370cae"
+    },
+    "candidate_addresses": [
+      "0x3747484567119592ff6841df399cf679955a111a",
+      "0x56c517308ec9dcbe1db9d38e8b42bc7a948f7ffa",
+      "0x48afbbd342f64ef8a9ab1c143719b63c2ad81710"
+    ]
+  },
+  "case_10": {
+    "incident": "DoughFina",
+    "source_files": {
+      "source/ConnectorDeleverageParaswap.sol": "4771cc943777040b0a58ac036e37da51dea14b10fc24f34c3131eca04f74c8ed",
+      "source/Interfaces.sol": "9b382c4a91fef58294fee59091693925fd736e7843b1227677add67115f4b431"
+    },
+    "candidate_addresses": [
+      "0x9f54e8eaa9658316bb8006e03fff1cb191aafbe6"
+    ]
+  },
+  "case_11": {
+    "incident": "Prisma",
+    "source_files": {
+      "source/MigrateTroveZap.sol": "9cd20926b5bf74adea15725a8d387e0a76353ca7f880234d05a63555adc2eebf"
+    },
+    "candidate_addresses": [
+      "0xcc7218100da61441905e0c327749972e3cbee9ee"
+    ]
+  },
+  "case_12": {
+    "incident": "Pickle",
+    "source_files": {
+      "source/controller-v4.sol": "a8137d55dc3939266db3810d9ffa32cb225b9f3649e048bde4bdc160227322cd"
+    },
+    "candidate_addresses": [
+      "0x6847259b2b3a4c17e7c43c54409810af48ba5210"
+    ]
+  },
+  "case_13": {
+    "incident": "Harvest",
+    "source_files": {
+      "source/CRVStrategyStableMainnet.sol": "62111536a6143e4a269a172e45761f5a2c22d0aea578d75518d055c2471726e6",
+      "source/Curve_Valuation_Pool.vy": "5eeda9ffea88a643f8a22773c4917d69769edc69073415e1d47fdf98680a26bc",
+      "source/Curve_Y_Pool.vy": "ee3a30e07f2e1a5f02e9f758972dfb62ded9df0ec010e30e8de9ecbc9bfa5f03",
+      "source/Harvest_Vault.sol": "1ff5ead8d063c2d358fc05b9a7303e5c900dadd37cfb5c9ab63e8cd5ffa22ae6"
+    },
+    "candidate_addresses": [
+      "0xd55ada00494d96ce1029c201425249f9dfd216cc",
+      "0xbbc81d23ea2c3ec7e56d39296f0cbb648873a5d3",
+      "0x45f783cce6b7ff23b2ab2d70e416cdb7d6055f51",
+      "0x9b3be0cc5dd26fd0254088d03d8206792715588b"
+    ]
+  },
+  "case_14": {
+    "incident": "Makina",
+    "source_files": {
+      "source/caliber/src/caliber/Caliber.sol": "19adf298f29a4c6ae26506224306ef914986b238aa2ac187dca0ee9036e0f608",
+      "source/machine/src/libraries/MachineUtils.sol": "13e18a7e25e3fe51c9da3885dc1b658a1c8edc47d8c445a793552a1d8b2587c6",
+      "source/machine/src/machine/Machine.sol": "adf11edcb4112f1e84674dd8f89ea33a5c3d9a502e3632221aec996e69aab959"
+    },
+    "candidate_addresses": [
+      "0x06147e073b854521c7b778280e7d7dbafb2d4898",
+      "0xe10572ea8e9ed9cc7f9a528da3856a5caa26c7bf",
+      "0xe5504cf018e67be842b0e6f738d9a32230c05ec3",
+      "0x6a759cae19aa25b41237089eb0bbbc4473bfb996"
+    ]
+  },
+  "case_15": {
+    "incident": "IndexedFinance",
+    "source_files": {
+      "source/IndexPool.sol": "7d050182b22c945b56aa25148ec0f10ec1d46268bba54737516f930c7de3a145",
+      "source/MarketCapSqrtController.sol": "224d774f0986d3a8cb4621b1975097190444ce72c15ab365f29a87426fb585f6"
+    },
+    "candidate_addresses": [
+      "0x120c6956d292b800a835cb935c9dd326bdb4e011",
+      "0x5bd628141c62a901e0a83e630ce5fafa95bbdee4",
+      "0xfa6de2697d59e88ed7fc4dfe5a33dac43565ea41",
+      "0x48923befe0b63b6611111fbc15e45a5ef8a4224f",
+      "0xf00a38376c8668fc1f3cd3daeef42e0e44a7fcdb"
+    ]
+  },
+  "case_16": {
+    "incident": "Zunami",
+    "source_files": {
+      "source/ElasticERC20.sol": "64f50de8bf56b34daccb16b1b36b14f15680ba600ff472ab097d1297d016b620",
+      "source/IAssetPriceOracle.sol": "2a6a1e23080b968166610a94a1950a8f852f6ca74215e15a895db04fc49b9622",
+      "source/PricableAsset.sol": "e9bad4fd9d6837c0abf7f2e3aa5fdb5f31035a4e235eb91680747522c284345d",
+      "source/ZunamiElasticRigidVault.sol": "e9836c14761f16d7a497d2e031696cd981e7a3e37d53abfd5b20c9f9926020ed"
+    },
+    "candidate_addresses": [
+      "0xb40b6608b2743e691c9b54ddbdee7bf03cd79f1c"
+    ]
+  },
+  "case_17": {
+    "incident": "Akropolis",
+    "source_files": {
+      "source/savingsmodule/SavingsModule.sol": "1930a8318b134f1ee65824809e9e99600d0e51d962037e90583fa7cd3d405381"
+    },
+    "candidate_addresses": [
+      "0x1cec0e358f882733c5ecc028d8a0c24baee02004"
+    ]
+  },
+  "case_18": {
+    "incident": "Revest",
+    "source_files": {
+      "source/FNFTHandler.sol": "5050cc5a04be4d4c1b584c3964a25430ac32638da9a0d8a144959eb7ad50ae22",
+      "source/Revest.sol": "7d6cdcdf35cd8c78188656ac76a6ae2d74b10ac4b00b48591b5991578aa6ad70",
+      "source/TokenVault.sol": "06786369bd8f7f9b8417b4530e1e938ab8940bcf33a09c710055eb73b6a80691"
+    },
+    "candidate_addresses": [
+      "0x2320a28f52334d62622cc2eafa15de55f9987ed9",
+      "0xe952bda8c06481506e4731c4f54ced2d4ab81659",
+      "0xa81bd16aa6f6b25e66965a2f842e9c806c0aa11f"
+    ]
+  },
+  "case_19": {
+    "incident": "DFX",
+    "source_files": {
+      "source/Curve.sol": "f690e329180d460ccbf87c0f5e3cf1feb4edd14f5b9e2c671b16fd550c68037e"
+    },
+    "candidate_addresses": [
+      "0x46161158b1947d9149e066d6d31af1283b2d377c",
+      "0x17af88bcc6590bbad6ec29e4ba63e132cb572326"
+    ]
+  },
+  "case_20": {
+    "incident": "TheDAO",
+    "source_files": {
+      "source/TheDAO.sol": "fd62eaa8b54bc7ad92b510b16cd70d635433a4ba153cc6e04462542bae8596ba"
+    },
+    "candidate_addresses": [
+      "0xbb9bc244d798123fde783fcc1c72d3bb8c189413"
+    ]
+  }
+}
