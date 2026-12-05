@@ -2,13 +2,55 @@
 
 This repository accompanies a KTH master's thesis on how three AI models analyse 20 historical Ethereum smart-contract exploits under five evidence conditions. The study evaluates 300 responses for vulnerability classification, root-cause explanation, and evidence localisation.
 
+## Revised primary results (v0.2.0)
+
+The revised thesis uses 300 scored responses: 180 original responses from A, B-VLM and C-VLM, and 120 regenerated responses from B-LM and C-LM after removal of incident-identifying trace headers.
+
+| Evidence condition | Correct classifications |
+| --- | ---: |
+| A | 39/60 (65.0%) |
+| B-VLM | 16/60 (26.7%) |
+| B-LM | 25/60 (41.7%) |
+| C-VLM | 44/60 (73.3%) |
+| C-LM | 46/60 (76.7%) |
+| **Total** | **170/300 (56.7%)** |
+
+Under the corrected MetaPool label, 132/170 correctly classified responses (77.6%) receive full credit for root-cause explanation and applicable evidence localisation. Requiring full execution localisation as well in combined conditions yields 125/170 (73.5%). Under the original MetaPool label the revised classification total is 162/300.
+
+### Revised replication archive
+
+See [GitHub Releases](https://github.com/Tedabayo/vlm-smart-contract-trace-replication/releases) for `v0.2.0-revised-results` and its asset `Thesis_Replication_v0.2.0-revised-results.zip`. Until that asset is published, the public release contains only the original experimental response and scoring records.
+
+The revised archive contains neutral trace inputs, all 120 regenerated responses without response-text redactions, final numerical scoring records, the retrospective B1 contamination audit, permitted request records, and the O1 source reconstruction procedure. Third-party source excerpts and full C-LM request bodies are reconstructed locally rather than redistributed.
+
+Extract the revised archive and run:
+
+```sh
+python3 verify_revised.py
+```
+
+For source-input and reconstructed request verification, run:
+
+```sh
+python3 O1_source_reconstruction/retrieve_and_verify.py --output ./reconstructed
+python3 verify_revised.py ./reconstructed
+```
+
+The revised archive was tested against the author's previously retrieved source files: 270/270 source files matched, along with all 180 non-source inputs and the 120 regenerated response hashes. Historical Table 7.2 values are transcribed from the thesis; revised values are recomputed from recorded scores.
+
+### Header sensitivity analysis
+
+Using the corrected MetaPool label in both datasets, B-LM classification decreased from 35/60 (58.3%) to 25/60 (41.7%); C-LM increased from 45/60 (75.0%) to 46/60 (76.7%). The aggregate classification result changed from 179/300 to 170/300. Changes in invocation controls, run-to-run variation and the Harvest source-input deviation prevent attribution exclusively to header removal. The visual and structured-text representations are not information-matched.
+
+The original v0.1.0 release below remains unchanged and is retained for inspection of the original experiment and sensitivity analysis.
+
 ## Original experimental results
 
 In the original experimental runs, the models correctly classified **179 of 300 responses (59.7%)** under the corrected MetaPool reference label. Among those 179 responses, **157 (87.7%)** received full credit for both root-cause explanation and applicable evidence localisation. For the combined source-and-trace conditions, this localisation measure uses the source-localisation score.
 
 The correction changes the reference class for MetaPool (`case_09`) from Improper Input Validation to Business Logic Flaw. Seven existing responses receive classification credit under the corrected label. Both analyses use the same 300 responses and the same researcher-assigned root-cause and localisation scores.
 
-## Research archive
+## Original research archive (v0.1.0)
 
 Download the research archive from the [v0.1.0 release](https://github.com/Tedabayo/vlm-smart-contract-trace-replication/releases/tag/v0.1.0-results-audit). The ZIP contains a partial replication and results-audit package.
 
@@ -25,7 +67,7 @@ On 3 December 2026, the thesis author successfully reconstructed all 90 unique e
 
 Third-party contract source code is not directly redistributed. The original v0.1.0 release remains unchanged. Compatibility with its withheld-file records and end-to-end model reruns have not been independently verified.
 
-## Offline verification
+## Offline verification of original results (v0.1.0)
 
 Download and extract the v0.1.0 research archive. Run the commands below from the extracted directory containing `reproduce_aggregates.py` and the `scoring/` folder.
 
