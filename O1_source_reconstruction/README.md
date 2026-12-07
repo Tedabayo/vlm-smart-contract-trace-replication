@@ -1,77 +1,52 @@
 # O1 — Reconstructing source-code inputs
 
-The source-excerpt inputs for Conditions A, C-LM and C-VLM can be reconstructed
-from the publicly verified Ethereum contract sources via Etherscan API V2.
-This directory distributes retrieval code and provenance metadata, not copies
-of the third-party Solidity or Vyper source excerpts.
+Recover the source excerpts for A, C-LM and C-VLM from verified Ethereum contract sources using Etherscan API V2. This directory contains retrieval code and provenance, not third-party source excerpts.
 
-## Requirements
+## Requirements and usage
 
-- Python 3 (standard library only).
-- Internet access and a valid Etherscan API key.
+- Python 3 (standard library only), internet access and an Etherscan API key.
+- Use a fresh output directory and keep the key private.
 
-From this directory, run:
+Run from this directory:
 
 ```sh
 python3 retrieve_and_verify.py --output ./reconstructed
 ```
 
-Enter your own Etherscan API key at the hidden prompt (or set ETHERSCAN_API_KEY
-locally). Never commit or share the key. Use a fresh output directory.
-
-Expected final line (followed by the report location):
+Enter your key at the hidden prompt or set `ETHERSCAN_API_KEY` locally. Expected result:
 
 ```text
 Verified 90/90 unique excerpts; wrote 270 condition files.
 ```
 
-The output contains A/case_XX/excerpt_N.sol (or .vy), C-LM and C-VLM with the
-same relative condition/case/filename layout as the revised experimental
-archive. The script refuses to overwrite a file with different bytes. If
-your local copy of the replication data contains placeholders, keep the
-reconstruction separate and replace the placeholders only in a local working
-copy, using the matching case and condition paths. Do not feed the provenance
-metadata, contract addresses, or incident labels to the models.
+Files follow the original layout: `A/case_XX/excerpt_N.sol` (or `.vy`), with corresponding C-LM and C-VLM paths. The script refuses to overwrite different bytes. Replace placeholders only in a local working copy. Do not send provenance metadata, addresses or incident labels to models.
 
 ## Files
 
-- `retrieve_and_verify.py`: the V2 retrieval script used in the successful
-  consolidated run.
-- `excerpt_manifest.json`: 90 case/excerpt entries, original source paths,
-  inclusive line ranges, extraction methods, expected byte sizes and SHA-256
-  hashes, declared source SPDX values, and any alternative source matches.
-- `source_inventory.json`: historical address candidates and full-source
-  hashes for 37 selected source files.
-- `O1_public_verification.json`: author-provided consolidated successful
-  live retrieval report.
-- `archive_manifest_check.json` and `archive_excerpt_hashes.csv`: independent
-  comparison of the supplied revised experimental archive to the manifest.
+| File | Purpose |
+| --- | --- |
+| `retrieve_and_verify.py` | V2 retrieval and hash verification |
+| `excerpt_manifest.json` | 90 excerpt entries: paths, line ranges, extraction methods, sizes, hashes, declared SPDX values and alternative matches |
+| `source_inventory.json` | Address candidates and 37 full-source hashes |
+| `O1_public_verification.json` | Author's successful live retrieval report |
+| `archive_manifest_check.json`, `archive_excerpt_hashes.csv` | Separate comparison of revised archive and manifest |
+| `retrieval_v2_notes.txt` | Historical development notes and two corrected addresses |
 
 ## Verification and limitations
 
-The consolidated report records 28 API requests with no recorded errors,
-90/90 unique excerpt matches, and 270 output files across the three conditions.
-33 of the 37 original full-source hashes match; the other four (three Revest
-files and TheDAO) have matching selected excerpts but differing full-source
-hashes. All 90 excerpts match at the recorded line ranges; 14 use CRLF-to-LF
-normalisation as specified in the manifest. The extraction script accepts only
-bytes matching the expected excerpt size and SHA-256. The full-source variant
-selection can account for line endings and terminal newlines.
+The author's live retrieval recorded:
 
-The separate archive check confirms all 270 source-excerpt files in the
-supplied revised archive match the manifest. The recorded live run was
-performed by the thesis author; the archive check did not repeat the API calls.
-Public retrieval depends on continuing Etherscan availability and API access.
-This procedure reconstructs source inputs; it is not a test of model reruns,
-response completeness, or the end-to-end execution of the public package.
+| Check | Result |
+| --- | ---: |
+| API requests | 28 (no recorded errors) |
+| Unique excerpts | 90/90 |
+| Condition files | 270/270 |
+| Full-source hashes | 33/37 |
 
-Licence identifiers are declarations and do not establish redistribution
-clearance. Original contract source remains subject to applicable terms.
-Keep retrieved source and reconstructed inputs local unless redistribution is
-permitted. Do not treat this directory's publication as a licence for the
-third-party contract code.
+Four full-source hashes differ (three Revest files and TheDAO), but their selected excerpts match. All 90 excerpts match the recorded line ranges; 14 use specified CRLF-to-LF normalisation. The script accepts only matching excerpt sizes and SHA-256 hashes. Full-source variant selection accounts for line endings and terminal newlines.
 
-API documentation: https://docs.etherscan.io/api-reference/endpoint/getsourcecode
+A separate archive check confirms all 270 excerpt hashes without repeating API calls. Retrieval depends on Etherscan access; this verifies source inputs, not model reruns, response completeness or end-to-end package execution.
 
-The original V2 README is retained as `retrieval_v2_notes.txt` for the
-development history, including the two corrected historical addresses.
+Declared licence identifiers do not establish redistribution permission. Keep retrieved sources and reconstructed inputs local unless redistribution is permitted.
+
+[Etherscan API documentation](https://docs.etherscan.io/api-reference/endpoint/getsourcecode)
