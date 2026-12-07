@@ -132,4 +132,4 @@ The archive supports inspection of the included traces, file-integrity checks, a
 
 The researcher identified Alchemy Ethereum Mainnet as the RPC provider used with Foundry Anvil for transaction reconstruction, based on locally reviewed shell history. The archive contains no credentials. This attribution does not establish redistribution rights for third-party data.
 
-No blanket licence is asserted for third-party source material, blockchain-derived material, or model-generated content. See `PUBLICATION_REVIEW.md`, `REPLICATION_SCOPE.md`, and `KNOWN_LIMITATIONS.md` in the archive for screening findings, attribution, and study limitations.
+No blanket licence is asserted for third-party source material, blockchain-derived material, or model-generated content. For the original v0.1.0 archive, see `PUBLICATION_REVIEW.md`, `REPLICATION_SCOPE.md`, and `KNOWN_LIMITATIONS.md`. For the revised v0.2.0 archive, see `publication_review/REVIEW.md` for the publication record and `README.md` for the scope and limitations.
