@@ -21,7 +21,7 @@ The primary dataset contains 300 responses: 180 retained original responses (A, 
 
 ### Revised replication archive
 
-[GitHub Releases](https://github.com/Tedabayo/vlm-smart-contract-trace-replication/releases) — planned tag `v0.2.0-revised-results`, asset `Thesis_Replication_v0.2.0-complete.zip`. The revised asset is not yet published.
+[Download the revised replication package (v0.2.0)](https://github.com/Tedabayo/vlm-smart-contract-trace-replication/releases/download/v0.2.0-revised-results/Thesis_Replication_v0.2.0-complete.zip) · [Release notes](https://github.com/Tedabayo/vlm-smart-contract-trace-replication/releases/tag/v0.2.0-revised-results).
 
 The archive includes all 300 unredacted primary responses, neutral trace inputs, final scores, the B1 contamination audit, permitted request records and O1 source reconstruction tools. Third-party excerpts and full C-LM request bodies are reconstructed locally.
 
