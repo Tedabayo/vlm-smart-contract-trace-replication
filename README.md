@@ -19,9 +19,9 @@ Under the corrected MetaPool label, 132/170 correctly classified responses (77.6
 
 ### Revised replication archive
 
-See [GitHub Releases](https://github.com/Tedabayo/vlm-smart-contract-trace-replication/releases) for `v0.2.0-revised-results` and its asset `Thesis_Replication_v0.2.0-revised-results.zip`. Until that asset is published, the public release contains only the original experimental response and scoring records.
+See [GitHub Releases](https://github.com/Tedabayo/vlm-smart-contract-trace-replication/releases) for `v0.2.0-revised-results` and its asset `Thesis_Replication_v0.2.0-complete.zip`. Until that asset is published, the public release contains only the original experimental response and scoring records.
 
-The revised archive contains neutral trace inputs, all 120 regenerated responses without response-text redactions, final numerical scoring records, the retrospective B1 contamination audit, permitted request records, and the O1 source reconstruction procedure. Third-party source excerpts and full C-LM request bodies are reconstructed locally rather than redistributed.
+The revised archive contains the complete 300-response primary-analysis dataset (180 retained original responses and 120 regenerated responses), neutral trace inputs, final numerical scoring records, the retrospective B1 contamination audit, permitted request records, and the O1 source reconstruction procedure. All 300 response files are unchanged from the supplied local research archive and match the final score records by SHA-256. The original v0.1.0 release remains available for historical sensitivity-analysis records. Third-party source excerpts and full C-LM request bodies are reconstructed locally rather than redistributed.
 
 Extract the revised archive and run:
 
@@ -36,7 +36,7 @@ python3 O1_source_reconstruction/retrieve_and_verify.py --output ./reconstructed
 python3 verify_revised.py ./reconstructed
 ```
 
-The revised archive was tested against the author's previously retrieved source files: 270/270 source files matched, along with all 180 non-source inputs and the 120 regenerated response hashes. Historical Table 7.2 values are transcribed from the thesis; revised values are recomputed from recorded scores.
+The revised archive was tested against the author's previously retrieved source files: 270/270 source files matched, along with all 180 non-source inputs and all 300 primary-response hashes. The score CSV and JSON agree for all 300 records. Historical Table 7.2 values are transcribed from the thesis; revised values are recomputed from recorded scores.
 
 ### Header sensitivity analysis
 
@@ -128,7 +128,7 @@ The original aggregation script uses the earlier MetaPool label. It reproduces *
 
 ## Scope and limitations
 
-The archive supports inspection of the included traces, file-integrity checks, and verification of aggregate results from the recorded scores. The original release withholds third-party Solidity/Vyper source excerpts; the separate reconstruction procedure described above recovers the source inputs of the revised experimental archive. Complete independent reproduction of all commercial model requests remains limited by redactions in public response copies, incomplete per-request invocation metadata, and the absence of an end-to-end replication test. Public source reconstruction also depends on continued Etherscan availability and API access. The original GPT and Claude collection runners are unavailable. The aggregate checks reproduce the researcher's recorded judgments and do not independently re-score the responses.
+The archive supports inspection of the included traces, file-integrity checks, and verification of aggregate results from the recorded scores. The original release withholds third-party Solidity/Vyper source excerpts; the separate reconstruction procedure described above recovers the source inputs of the revised experimental archive. Complete independent reproduction of all commercial model requests remains limited by incomplete per-request invocation metadata and the absence of an end-to-end replication test. The original v0.1.0 public response copies include redactions; the revised archive uses the unredacted primary response files from the local research archive. No blanket redistribution permission is established. Public source reconstruction also depends on continued Etherscan availability and API access. The original GPT and Claude collection runners are unavailable. The aggregate checks reproduce the researcher's recorded judgments and do not independently re-score the responses.
 
 The researcher identified Alchemy Ethereum Mainnet as the RPC provider used with Foundry Anvil for transaction reconstruction, based on locally reviewed shell history. The archive contains no credentials. This attribution does not establish redistribution rights for third-party data.
 
